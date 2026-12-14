@@ -1,0 +1,5 @@
+# Dependencias do frontend e do download do modelo (instaladas no .venv)
+fastapi==0.141.1
+uvicorn==0.52.4
+huggingface_hub[hf_xet]==1.31.0
+httpx==0.28.1

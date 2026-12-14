@@ -1,0 +1,6619 @@
+{
+ "scenes": [
+  {
+   "id": "s01-abertura",
+   "audio": "audio/s01-abertura.mp3",
+   "durationMs": 18054,
+   "words": [
+    {
+     "text": "Neste",
+     "startMs": 0,
+     "endMs": 337
+    },
+    {
+     "text": "vídeo,",
+     "startMs": 395,
+     "endMs": 909
+    },
+    {
+     "text": "você",
+     "startMs": 1063,
+     "endMs": 1270
+    },
+    {
+     "text": "vai",
+     "startMs": 1328,
+     "endMs": 1468
+    },
+    {
+     "text": "aprender",
+     "startMs": 1491,
+     "endMs": 1967
+    },
+    {
+     "text": "a",
+     "startMs": 2025,
+     "endMs": 2048
+    },
+    {
+     "text": "ter",
+     "startMs": 2095,
+     "endMs": 2222
+    },
+    {
+     "text": "o",
+     "startMs": 2269,
+     "endMs": 2315
+    },
+    {
+     "text": "seu",
+     "startMs": 2373,
+     "endMs": 2513
+    },
+    {
+     "text": "próprio",
+     "startMs": 2594,
+     "endMs": 2977
+    },
+    {
+     "text": "ChatGPT,",
+     "startMs": 3035,
+     "endMs": 4033
+    },
+    {
+     "text": "rodando",
+     "startMs": 4150,
+     "endMs": 4544
+    },
+    {
+     "text": "no",
+     "startMs": 4591,
+     "endMs": 4672
+    },
+    {
+     "text": "seu",
+     "startMs": 4718,
+     "endMs": 4869
+    },
+    {
+     "text": "computador.",
+     "startMs": 4916,
+     "endMs": 5624
+    },
+    {
+     "text": "Sem",
+     "startMs": 5949,
+     "endMs": 6170
+    },
+    {
+     "text": "mensalidade,",
+     "startMs": 6216,
+     "endMs": 7064
+    },
+    {
+     "text": "sem",
+     "startMs": 7099,
+     "endMs": 7261
+    },
+    {
+     "text": "limite",
+     "startMs": 7319,
+     "endMs": 7737
+    },
+    {
+     "text": "de",
+     "startMs": 7784,
+     "endMs": 7865
+    },
+    {
+     "text": "mensagens,",
+     "startMs": 7911,
+     "endMs": 8672
+    },
+    {
+     "text": "e",
+     "startMs": 8789,
+     "endMs": 8913
+    },
+    {
+     "text": "sem",
+     "startMs": 8971,
+     "endMs": 9122
+    },
+    {
+     "text": "mandar",
+     "startMs": 9145,
+     "endMs": 9435
+    },
+    {
+     "text": "os",
+     "startMs": 9482,
+     "endMs": 9528
+    },
+    {
+     "text": "seus",
+     "startMs": 9551,
+     "endMs": 9737
+    },
+    {
+     "text": "dados",
+     "startMs": 9807,
+     "endMs": 10097
+    },
+    {
+     "text": "para",
+     "startMs": 10178,
+     "endMs": 10387
+    },
+    {
+     "text": "ninguém.",
+     "startMs": 10434,
+     "endMs": 10898
+    },
+    {
+     "text": "Eu",
+     "startMs": 11107,
+     "endMs": 11281
+    },
+    {
+     "text": "vou",
+     "startMs": 11328,
+     "endMs": 11421
+    },
+    {
+     "text": "mostrar",
+     "startMs": 11467,
+     "endMs": 11815
+    },
+    {
+     "text": "tudo,",
+     "startMs": 11873,
+     "endMs": 12343
+    },
+    {
+     "text": "passo",
+     "startMs": 12488,
+     "endMs": 12865
+    },
+    {
+     "text": "a",
+     "startMs": 12923,
+     "endMs": 12958
+    },
+    {
+     "text": "passo,",
+     "startMs": 13016,
+     "endMs": 13561
+    },
+    {
+     "text": "do",
+     "startMs": 13677,
+     "endMs": 13828
+    },
+    {
+     "text": "zero.",
+     "startMs": 13945,
+     "endMs": 14455
+    },
+    {
+     "text": "Mesmo",
+     "startMs": 14734,
+     "endMs": 15024
+    },
+    {
+     "text": "que",
+     "startMs": 15059,
+     "endMs": 15129
+    },
+    {
+     "text": "você",
+     "startMs": 15175,
+     "endMs": 15408
+    },
+    {
+     "text": "nunca",
+     "startMs": 15501,
+     "endMs": 15779
+    },
+    {
+     "text": "tenha",
+     "startMs": 15826,
+     "endMs": 16023
+    },
+    {
+     "text": "feito",
+     "startMs": 16081,
+     "endMs": 16348
+    },
+    {
+     "text": "nada",
+     "startMs": 16394,
+     "endMs": 16603
+    },
+    {
+     "text": "parecido,",
+     "startMs": 16650,
+     "endMs": 17265
+    },
+    {
+     "text": "vai",
+     "startMs": 17288,
+     "endMs": 17416
+    },
+    {
+     "text": "conseguir.",
+     "startMs": 17463,
+     "endMs": 18054
+    }
+   ]
+  },
+  {
+   "id": "s02-como-funciona",
+   "audio": "audio/s02-como-funciona.mp3",
+   "durationMs": 23267,
+   "words": [
+    {
+     "text": "Antes",
+     "startMs": 0,
+     "endMs": 337
+    },
+    {
+     "text": "de",
+     "startMs": 360,
+     "endMs": 418
+    },
+    {
+     "text": "começar,",
+     "startMs": 464,
+     "endMs": 1115
+    },
+    {
+     "text": "entenda",
+     "startMs": 1161,
+     "endMs": 1591
+    },
+    {
+     "text": "o",
+     "startMs": 1614,
+     "endMs": 1637
+    },
+    {
+     "text": "que",
+     "startMs": 1683,
+     "endMs": 1776
+    },
+    {
+     "text": "nós",
+     "startMs": 1823,
+     "endMs": 2009
+    },
+    {
+     "text": "vamos",
+     "startMs": 2101,
+     "endMs": 2403
+    },
+    {
+     "text": "montar.",
+     "startMs": 2473,
+     "endMs": 3093
+    },
+    {
+     "text": "A",
+     "startMs": 3380,
+     "endMs": 3445
+    },
+    {
+     "text": "sua",
+     "startMs": 3537,
+     "endMs": 3688
+    },
+    {
+     "text": "placa",
+     "startMs": 3735,
+     "endMs": 4037
+    },
+    {
+     "text": "de",
+     "startMs": 4083,
+     "endMs": 4164
+    },
+    {
+     "text": "vídeo",
+     "startMs": 4234,
+     "endMs": 4571
+    },
+    {
+     "text": "vai",
+     "startMs": 4652,
+     "endMs": 4931
+    },
+    {
+     "text": "rodar",
+     "startMs": 4989,
+     "endMs": 5337
+    },
+    {
+     "text": "o",
+     "startMs": 5360,
+     "endMs": 5395
+    },
+    {
+     "text": "modelo",
+     "startMs": 5442,
+     "endMs": 5836
+    },
+    {
+     "text": "de",
+     "startMs": 5871,
+     "endMs": 5918
+    },
+    {
+     "text": "inteligência",
+     "startMs": 5941,
+     "endMs": 6510
+    },
+    {
+     "text": "artificial.",
+     "startMs": 6533,
+     "endMs": 7315
+    },
+    {
+     "text": "Um",
+     "startMs": 7602,
+     "endMs": 7725
+    },
+    {
+     "text": "programa",
+     "startMs": 7760,
+     "endMs": 8213
+    },
+    {
+     "text": "chamado",
+     "startMs": 8248,
+     "endMs": 8735
+    },
+    {
+     "text": "worker",
+     "startMs": 8805,
+     "endMs": 9298
+    },
+    {
+     "text": "recebe",
+     "startMs": 9401,
+     "endMs": 9880
+    },
+    {
+     "text": "as",
+     "startMs": 9915,
+     "endMs": 9984
+    },
+    {
+     "text": "perguntas",
+     "startMs": 10077,
+     "endMs": 10681
+    },
+    {
+     "text": "e",
+     "startMs": 10739,
+     "endMs": 10762
+    },
+    {
+     "text": "devolve",
+     "startMs": 10820,
+     "endMs": 11273
+    },
+    {
+     "text": "as",
+     "startMs": 11296,
+     "endMs": 11378
+    },
+    {
+     "text": "respostas.",
+     "startMs": 11447,
+     "endMs": 12388
+    },
+    {
+     "text": "Um",
+     "startMs": 12667,
+     "endMs": 12817
+    },
+    {
+     "text": "painel,",
+     "startMs": 12899,
+     "endMs": 13733
+    },
+    {
+     "text": "que",
+     "startMs": 13912,
+     "endMs": 14081
+    },
+    {
+     "text": "abre",
+     "startMs": 14162,
+     "endMs": 14510
+    },
+    {
+     "text": "no",
+     "startMs": 14557,
+     "endMs": 14626
+    },
+    {
+     "text": "navegador,",
+     "startMs": 14684,
+     "endMs": 15439
+    },
+    {
+     "text": "deixa",
+     "startMs": 15648,
+     "endMs": 15903
+    },
+    {
+     "text": "você",
+     "startMs": 15938,
+     "endMs": 16147
+    },
+    {
+     "text": "controlar",
+     "startMs": 16217,
+     "endMs": 16623
+    },
+    {
+     "text": "tudo",
+     "startMs": 16670,
+     "endMs": 16890
+    },
+    {
+     "text": "com",
+     "startMs": 16937,
+     "endMs": 17064
+    },
+    {
+     "text": "cliques.",
+     "startMs": 17122,
+     "endMs": 17598
+    },
+    {
+     "text": "E,",
+     "startMs": 17691,
+     "endMs": 17761
+    },
+    {
+     "text": "se",
+     "startMs": 17831,
+     "endMs": 17935
+    },
+    {
+     "text": "você",
+     "startMs": 17993,
+     "endMs": 18295
+    },
+    {
+     "text": "quiser,",
+     "startMs": 18411,
+     "endMs": 18905
+    },
+    {
+     "text": "um",
+     "startMs": 19044,
+     "endMs": 19157
+    },
+    {
+     "text": "túnel",
+     "startMs": 19227,
+     "endMs": 19575
+    },
+    {
+     "text": "leva",
+     "startMs": 19610,
+     "endMs": 19831
+    },
+    {
+     "text": "tudo",
+     "startMs": 19877,
+     "endMs": 20179
+    },
+    {
+     "text": "isso",
+     "startMs": 20249,
+     "endMs": 20400
+    },
+    {
+     "text": "para",
+     "startMs": 20423,
+     "endMs": 20585
+    },
+    {
+     "text": "a",
+     "startMs": 20609,
+     "endMs": 20632
+    },
+    {
+     "text": "internet,",
+     "startMs": 20702,
+     "endMs": 21143
+    },
+    {
+     "text": "para",
+     "startMs": 21212,
+     "endMs": 21352
+    },
+    {
+     "text": "você",
+     "startMs": 21398,
+     "endMs": 21596
+    },
+    {
+     "text": "usar",
+     "startMs": 21665,
+     "endMs": 21874
+    },
+    {
+     "text": "de",
+     "startMs": 21921,
+     "endMs": 21990
+    },
+    {
+     "text": "qualquer",
+     "startMs": 22037,
+     "endMs": 22385
+    },
+    {
+     "text": "lugar.",
+     "startMs": 22431,
+     "endMs": 23267
+    }
+   ]
+  },
+  {
+   "id": "s03-requisitos",
+   "audio": "audio/s03-requisitos.mp3",
+   "durationMs": 21603,
+   "words": [
+    {
+     "text": "Do",
+     "startMs": 0,
+     "endMs": 151
+    },
+    {
+     "text": "que",
+     "startMs": 197,
+     "endMs": 279
+    },
+    {
+     "text": "você",
+     "startMs": 337,
+     "endMs": 534
+    },
+    {
+     "text": "precisa?",
+     "startMs": 604,
+     "endMs": 1068
+    },
+    {
+     "text": "Primeiro:",
+     "startMs": 1091,
+     "endMs": 1774
+    },
+    {
+     "text": "uma",
+     "startMs": 1961,
+     "endMs": 2187
+    },
+    {
+     "text": "placa",
+     "startMs": 2245,
+     "endMs": 2570
+    },
+    {
+     "text": "de",
+     "startMs": 2628,
+     "endMs": 2721
+    },
+    {
+     "text": "vídeo",
+     "startMs": 2791,
+     "endMs": 3169
+    },
+    {
+     "text": "NVIDIA,",
+     "startMs": 3305,
+     "endMs": 4199
+    },
+    {
+     "text": "com",
+     "startMs": 4342,
+     "endMs": 4508
+    },
+    {
+     "text": "16 a 24 GB",
+     "startMs": 4555,
+     "endMs": 6389
+    },
+    {
+     "text": "de",
+     "startMs": 6413,
+     "endMs": 6471
+    },
+    {
+     "text": "memória",
+     "startMs": 6529,
+     "endMs": 6947
+    },
+    {
+     "text": "de",
+     "startMs": 6993,
+     "endMs": 7086
+    },
+    {
+     "text": "vídeo.",
+     "startMs": 7156,
+     "endMs": 7690
+    },
+    {
+     "text": "Segundo:",
+     "startMs": 7933,
+     "endMs": 8618
+    },
+    {
+     "text": "Windows",
+     "startMs": 8814,
+     "endMs": 9232
+    },
+    {
+     "text": "10",
+     "startMs": 9290,
+     "endMs": 9568
+    },
+    {
+     "text": "ou",
+     "startMs": 9745,
+     "endMs": 9923
+    },
+    {
+     "text": "11.",
+     "startMs": 9981,
+     "endMs": 10422
+    },
+    {
+     "text": "Terceiro:",
+     "startMs": 10539,
+     "endMs": 11275
+    },
+    {
+     "text": "uns",
+     "startMs": 11461,
+     "endMs": 11646
+    },
+    {
+     "text": "25 GB",
+     "startMs": 11716,
+     "endMs": 12761
+    },
+    {
+     "text": "livres",
+     "startMs": 12842,
+     "endMs": 13144
+    },
+    {
+     "text": "no",
+     "startMs": 13202,
+     "endMs": 13295
+    },
+    {
+     "text": "disco,",
+     "startMs": 13353,
+     "endMs": 13690
+    },
+    {
+     "text": "de",
+     "startMs": 13713,
+     "endMs": 13794
+    },
+    {
+     "text": "preferência",
+     "startMs": 13852,
+     "endMs": 14491
+    },
+    {
+     "text": "num",
+     "startMs": 14537,
+     "endMs": 14653
+    },
+    {
+     "text": "SSD.",
+     "startMs": 14677,
+     "endMs": 15522
+    },
+    {
+     "text": "E,",
+     "startMs": 15794,
+     "endMs": 15920
+    },
+    {
+     "text": "para",
+     "startMs": 15944,
+     "endMs": 16129
+    },
+    {
+     "text": "usar",
+     "startMs": 16164,
+     "endMs": 16373
+    },
+    {
+     "text": "fora",
+     "startMs": 16443,
+     "endMs": 16710
+    },
+    {
+     "text": "de",
+     "startMs": 16768,
+     "endMs": 16861
+    },
+    {
+     "text": "casa,",
+     "startMs": 16919,
+     "endMs": 17337
+    },
+    {
+     "text": "uma",
+     "startMs": 17383,
+     "endMs": 17569
+    },
+    {
+     "text": "conta",
+     "startMs": 17615,
+     "endMs": 17859
+    },
+    {
+     "text": "gratuita",
+     "startMs": 17894,
+     "endMs": 18498
+    },
+    {
+     "text": "no",
+     "startMs": 18544,
+     "endMs": 18660
+    },
+    {
+     "text": "ngrok.",
+     "startMs": 18718,
+     "endMs": 19340
+    },
+    {
+     "text": "Não",
+     "startMs": 19641,
+     "endMs": 19791
+    },
+    {
+     "text": "precisa",
+     "startMs": 19826,
+     "endMs": 20302
+    },
+    {
+     "text": "saber",
+     "startMs": 20349,
+     "endMs": 20616
+    },
+    {
+     "text": "programar.",
+     "startMs": 20662,
+     "endMs": 21603
+    }
+   ]
+  },
+  {
+   "id": "s04-ver-vram",
+   "audio": "audio/s04-ver-vram.mp3",
+   "durationMs": 16685,
+   "words": [
+    {
+     "text": "Não",
+     "startMs": 0,
+     "endMs": 186
+    },
+    {
+     "text": "sabe",
+     "startMs": 232,
+     "endMs": 488
+    },
+    {
+     "text": "quanta",
+     "startMs": 534,
+     "endMs": 789
+    },
+    {
+     "text": "memória",
+     "startMs": 836,
+     "endMs": 1254
+    },
+    {
+     "text": "a",
+     "startMs": 1277,
+     "endMs": 1300
+    },
+    {
+     "text": "sua",
+     "startMs": 1358,
+     "endMs": 1544
+    },
+    {
+     "text": "placa",
+     "startMs": 1579,
+     "endMs": 1881
+    },
+    {
+     "text": "tem?",
+     "startMs": 1939,
+     "endMs": 2327
+    },
+    {
+     "text": "Aperte",
+     "startMs": 2614,
+     "endMs": 3050
+    },
+    {
+     "text": "Ctrl,",
+     "startMs": 3096,
+     "endMs": 3665
+    },
+    {
+     "text": "Shift",
+     "startMs": 3816,
+     "endMs": 4257
+    },
+    {
+     "text": "e",
+     "startMs": 4281,
+     "endMs": 4606
+    },
+    {
+     "text": "Esc",
+     "startMs": 4640,
+     "endMs": 5103
+    },
+    {
+     "text": "ao",
+     "startMs": 5178,
+     "endMs": 5327
+    },
+    {
+     "text": "mesmo",
+     "startMs": 5373,
+     "endMs": 5640
+    },
+    {
+     "text": "tempo,",
+     "startMs": 5687,
+     "endMs": 6193
+    },
+    {
+     "text": "para",
+     "startMs": 6309,
+     "endMs": 6514
+    },
+    {
+     "text": "abrir",
+     "startMs": 6538,
+     "endMs": 6723
+    },
+    {
+     "text": "o",
+     "startMs": 6758,
+     "endMs": 6781
+    },
+    {
+     "text": "Gerenciador",
+     "startMs": 6840,
+     "endMs": 7443
+    },
+    {
+     "text": "de",
+     "startMs": 7490,
+     "endMs": 7548
+    },
+    {
+     "text": "Tarefas.",
+     "startMs": 7606,
+     "endMs": 8233
+    },
+    {
+     "text": "Clique",
+     "startMs": 8477,
+     "endMs": 8825
+    },
+    {
+     "text": "na",
+     "startMs": 8871,
+     "endMs": 8976
+    },
+    {
+     "text": "aba",
+     "startMs": 8999,
+     "endMs": 9220
+    },
+    {
+     "text": "Desempenho,",
+     "startMs": 9266,
+     "endMs": 9893
+    },
+    {
+     "text": "depois",
+     "startMs": 9928,
+     "endMs": 10264
+    },
+    {
+     "text": "em",
+     "startMs": 10323,
+     "endMs": 10369
+    },
+    {
+     "text": "GPU,",
+     "startMs": 10439,
+     "endMs": 10996
+    },
+    {
+     "text": "e",
+     "startMs": 11112,
+     "endMs": 11263
+    },
+    {
+     "text": "olhe",
+     "startMs": 11321,
+     "endMs": 11553
+    },
+    {
+     "text": "a",
+     "startMs": 11600,
+     "endMs": 11623
+    },
+    {
+     "text": "linha",
+     "startMs": 11669,
+     "endMs": 11890
+    },
+    {
+     "text": "Memória",
+     "startMs": 11936,
+     "endMs": 12389
+    },
+    {
+     "text": "dedicada",
+     "startMs": 12436,
+     "endMs": 12946
+    },
+    {
+     "text": "da",
+     "startMs": 12993,
+     "endMs": 13086
+    },
+    {
+     "text": "GPU.",
+     "startMs": 13155,
+     "endMs": 13690
+    },
+    {
+     "text": "Se",
+     "startMs": 14015,
+     "endMs": 14131
+    },
+    {
+     "text": "aparecer",
+     "startMs": 14177,
+     "endMs": 14700
+    },
+    {
+     "text": "16",
+     "startMs": 14734,
+     "endMs": 15222
+    },
+    {
+     "text": "ou",
+     "startMs": 15303,
+     "endMs": 15350
+    },
+    {
+     "text": "mais,",
+     "startMs": 15408,
+     "endMs": 15756
+    },
+    {
+     "text": "você",
+     "startMs": 15849,
+     "endMs": 16070
+    },
+    {
+     "text": "está",
+     "startMs": 16116,
+     "endMs": 16279
+    },
+    {
+     "text": "pronto.",
+     "startMs": 16325,
+     "endMs": 16685
+    }
+   ]
+  },
+  {
+   "id": "s05-baixar",
+   "audio": "audio/s05-baixar.mp3",
+   "durationMs": 18760,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 441
+    },
+    {
+     "text": "um:",
+     "startMs": 476,
+     "endMs": 697
+    },
+    {
+     "text": "baixar",
+     "startMs": 813,
+     "endMs": 1277
+    },
+    {
+     "text": "o",
+     "startMs": 1324,
+     "endMs": 1347
+    },
+    {
+     "text": "projeto.",
+     "startMs": 1393,
+     "endMs": 2009
+    },
+    {
+     "text": "Na",
+     "startMs": 2287,
+     "endMs": 2415
+    },
+    {
+     "text": "página",
+     "startMs": 2473,
+     "endMs": 2798
+    },
+    {
+     "text": "do",
+     "startMs": 2833,
+     "endMs": 2902
+    },
+    {
+     "text": "projeto",
+     "startMs": 2961,
+     "endMs": 3425
+    },
+    {
+     "text": "no",
+     "startMs": 3471,
+     "endMs": 3576
+    },
+    {
+     "text": "GitHub,",
+     "startMs": 3646,
+     "endMs": 4373
+    },
+    {
+     "text": "clique",
+     "startMs": 4506,
+     "endMs": 4841
+    },
+    {
+     "text": "no",
+     "startMs": 4887,
+     "endMs": 4957
+    },
+    {
+     "text": "botão",
+     "startMs": 5004,
+     "endMs": 5340
+    },
+    {
+     "text": "verde",
+     "startMs": 5398,
+     "endMs": 5700
+    },
+    {
+     "text": "Code,",
+     "startMs": 5809,
+     "endMs": 6392
+    },
+    {
+     "text": "e",
+     "startMs": 6562,
+     "endMs": 6653
+    },
+    {
+     "text": "depois",
+     "startMs": 6722,
+     "endMs": 7140
+    },
+    {
+     "text": "em",
+     "startMs": 7233,
+     "endMs": 7361
+    },
+    {
+     "text": "Download",
+     "startMs": 7419,
+     "endMs": 7872
+    },
+    {
+     "text": "ZIP.",
+     "startMs": 7965,
+     "endMs": 8385
+    },
+    {
+     "text": "Quando",
+     "startMs": 8666,
+     "endMs": 8926
+    },
+    {
+     "text": "terminar,",
+     "startMs": 8973,
+     "endMs": 9542
+    },
+    {
+     "text": "extraia",
+     "startMs": 9658,
+     "endMs": 10145
+    },
+    {
+     "text": "o",
+     "startMs": 10180,
+     "endMs": 10215
+    },
+    {
+     "text": "arquivo",
+     "startMs": 10273,
+     "endMs": 10749
+    },
+    {
+     "text": "e",
+     "startMs": 10807,
+     "endMs": 10888
+    },
+    {
+     "text": "coloque",
+     "startMs": 10947,
+     "endMs": 11260
+    },
+    {
+     "text": "a",
+     "startMs": 11283,
+     "endMs": 11306
+    },
+    {
+     "text": "pasta",
+     "startMs": 11364,
+     "endMs": 11690
+    },
+    {
+     "text": "num",
+     "startMs": 11736,
+     "endMs": 11817
+    },
+    {
+     "text": "caminho",
+     "startMs": 11864,
+     "endMs": 12177
+    },
+    {
+     "text": "curto,",
+     "startMs": 12224,
+     "endMs": 12560
+    },
+    {
+     "text": "como",
+     "startMs": 12595,
+     "endMs": 12815
+    },
+    {
+     "text": "C:\\uncesorend.",
+     "startMs": 12873,
+     "endMs": 15373
+    },
+    {
+     "text": "Evite",
+     "startMs": 15653,
+     "endMs": 16053
+    },
+    {
+     "text": "pastas",
+     "startMs": 16122,
+     "endMs": 16645
+    },
+    {
+     "text": "dentro",
+     "startMs": 16761,
+     "endMs": 17144
+    },
+    {
+     "text": "do",
+     "startMs": 17214,
+     "endMs": 17444
+    },
+    {
+     "text": "OneDrive.",
+     "startMs": 17564,
+     "endMs": 18759
+    }
+   ]
+  },
+  {
+   "id": "s06-instalar",
+   "audio": "audio/s06-instalar.mp3",
+   "durationMs": 27104,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 430
+    },
+    {
+     "text": "dois:",
+     "startMs": 476,
+     "endMs": 882
+    },
+    {
+     "text": "instalar.",
+     "startMs": 1033,
+     "endMs": 1805
+    },
+    {
+     "text": "Abra",
+     "startMs": 2099,
+     "endMs": 2445
+    },
+    {
+     "text": "a",
+     "startMs": 2468,
+     "endMs": 2491
+    },
+    {
+     "text": "pasta",
+     "startMs": 2549,
+     "endMs": 2967
+    },
+    {
+     "text": "firebase",
+     "startMs": 3060,
+     "endMs": 3745
+    },
+    {
+     "text": "worker,",
+     "startMs": 3803,
+     "endMs": 4370
+    },
+    {
+     "text": "e",
+     "startMs": 4536,
+     "endMs": 4648
+    },
+    {
+     "text": "dê",
+     "startMs": 4730,
+     "endMs": 4939
+    },
+    {
+     "text": "dois",
+     "startMs": 5090,
+     "endMs": 5415
+    },
+    {
+     "text": "cliques",
+     "startMs": 5473,
+     "endMs": 5868
+    },
+    {
+     "text": "no",
+     "startMs": 5914,
+     "endMs": 5984
+    },
+    {
+     "text": "arquivo",
+     "startMs": 6053,
+     "endMs": 6413
+    },
+    {
+     "text": "setup_worker.bat.",
+     "startMs": 6471,
+     "endMs": 8451
+    },
+    {
+     "text": "Uma",
+     "startMs": 8745,
+     "endMs": 8939
+    },
+    {
+     "text": "janela",
+     "startMs": 8997,
+     "endMs": 9311
+    },
+    {
+     "text": "preta",
+     "startMs": 9369,
+     "endMs": 9740
+    },
+    {
+     "text": "vai",
+     "startMs": 9798,
+     "endMs": 9961
+    },
+    {
+     "text": "abrir.",
+     "startMs": 10007,
+     "endMs": 10423
+    },
+    {
+     "text": "Ela",
+     "startMs": 10726,
+     "endMs": 10975
+    },
+    {
+     "text": "instala",
+     "startMs": 10998,
+     "endMs": 11428
+    },
+    {
+     "text": "o",
+     "startMs": 11451,
+     "endMs": 11474
+    },
+    {
+     "text": "Python,",
+     "startMs": 11567,
+     "endMs": 12138
+    },
+    {
+     "text": "cria",
+     "startMs": 12284,
+     "endMs": 12675
+    },
+    {
+     "text": "o",
+     "startMs": 12744,
+     "endMs": 12814
+    },
+    {
+     "text": "ambiente,",
+     "startMs": 12837,
+     "endMs": 13534
+    },
+    {
+     "text": "baixa",
+     "startMs": 13743,
+     "endMs": 14219
+    },
+    {
+     "text": "o",
+     "startMs": 14242,
+     "endMs": 14265
+    },
+    {
+     "text": "motor",
+     "startMs": 14323,
+     "endMs": 14718
+    },
+    {
+     "text": "de",
+     "startMs": 14765,
+     "endMs": 14811
+    },
+    {
+     "text": "inteligência",
+     "startMs": 14834,
+     "endMs": 15427
+    },
+    {
+     "text": "artificial",
+     "startMs": 15461,
+     "endMs": 16107
+    },
+    {
+     "text": "e,",
+     "startMs": 16204,
+     "endMs": 16342
+    },
+    {
+     "text": "por",
+     "startMs": 16377,
+     "endMs": 16563
+    },
+    {
+     "text": "último,",
+     "startMs": 16644,
+     "endMs": 17062
+    },
+    {
+     "text": "baixa",
+     "startMs": 17178,
+     "endMs": 17585
+    },
+    {
+     "text": "o",
+     "startMs": 17608,
+     "endMs": 17631
+    },
+    {
+     "text": "modelo,",
+     "startMs": 17689,
+     "endMs": 18270
+    },
+    {
+     "text": "que",
+     "startMs": 18421,
+     "endMs": 18525
+    },
+    {
+     "text": "tem",
+     "startMs": 18583,
+     "endMs": 18722
+    },
+    {
+     "text": "uns",
+     "startMs": 18769,
+     "endMs": 18862
+    },
+    {
+     "text": "13 GB.",
+     "startMs": 18931,
+     "endMs": 19953
+    },
+    {
+     "text": "Isso",
+     "startMs": 20197,
+     "endMs": 20487
+    },
+    {
+     "text": "pode",
+     "startMs": 20557,
+     "endMs": 20835
+    },
+    {
+     "text": "demorar.",
+     "startMs": 20893,
+     "endMs": 21439
+    },
+    {
+     "text": "Se",
+     "startMs": 21613,
+     "endMs": 21799
+    },
+    {
+     "text": "a",
+     "startMs": 21857,
+     "endMs": 21892
+    },
+    {
+     "text": "internet",
+     "startMs": 21938,
+     "endMs": 22449
+    },
+    {
+     "text": "cair,",
+     "startMs": 22565,
+     "endMs": 22995
+    },
+    {
+     "text": "é",
+     "startMs": 23111,
+     "endMs": 23181
+    },
+    {
+     "text": "só",
+     "startMs": 23262,
+     "endMs": 23448
+    },
+    {
+     "text": "rodar",
+     "startMs": 23506,
+     "endMs": 23819
+    },
+    {
+     "text": "de",
+     "startMs": 23866,
+     "endMs": 23935
+    },
+    {
+     "text": "novo:",
+     "startMs": 23982,
+     "endMs": 24408
+    },
+    {
+     "text": "o",
+     "startMs": 24575,
+     "endMs": 24657
+    },
+    {
+     "text": "download",
+     "startMs": 24726,
+     "endMs": 25260
+    },
+    {
+     "text": "continua",
+     "startMs": 25366,
+     "endMs": 25850
+    },
+    {
+     "text": "de",
+     "startMs": 25908,
+     "endMs": 25990
+    },
+    {
+     "text": "onde",
+     "startMs": 26036,
+     "endMs": 26268
+    },
+    {
+     "text": "parou.",
+     "startMs": 26326,
+     "endMs": 27104
+    }
+   ]
+  },
+  {
+   "id": "s07-placa-16",
+   "audio": "audio/s07-placa-16.mp3",
+   "durationMs": 18289,
+   "words": [
+    {
+     "text": "Se",
+     "startMs": 0,
+     "endMs": 139
+    },
+    {
+     "text": "a",
+     "startMs": 186,
+     "endMs": 209
+    },
+    {
+     "text": "sua",
+     "startMs": 267,
+     "endMs": 453
+    },
+    {
+     "text": "placa",
+     "startMs": 499,
+     "endMs": 813
+    },
+    {
+     "text": "tem",
+     "startMs": 859,
+     "endMs": 998
+    },
+    {
+     "text": "16 GB,",
+     "startMs": 1045,
+     "endMs": 2149
+    },
+    {
+     "text": "faça",
+     "startMs": 2328,
+     "endMs": 2665
+    },
+    {
+     "text": "um",
+     "startMs": 2688,
+     "endMs": 2746
+    },
+    {
+     "text": "ajuste",
+     "startMs": 2828,
+     "endMs": 3280
+    },
+    {
+     "text": "antes",
+     "startMs": 3339,
+     "endMs": 3733
+    },
+    {
+     "text": "de",
+     "startMs": 3768,
+     "endMs": 3826
+    },
+    {
+     "text": "instalar.",
+     "startMs": 3849,
+     "endMs": 4441
+    },
+    {
+     "text": "Abra",
+     "startMs": 4685,
+     "endMs": 4987
+    },
+    {
+     "text": "o",
+     "startMs": 5010,
+     "endMs": 5045
+    },
+    {
+     "text": "arquivo",
+     "startMs": 5126,
+     "endMs": 5510
+    },
+    {
+     "text": "worker.env",
+     "startMs": 5579,
+     "endMs": 6508
+    },
+    {
+     "text": "no",
+     "startMs": 6727,
+     "endMs": 6858
+    },
+    {
+     "text": "Bloco",
+     "startMs": 6916,
+     "endMs": 7206
+    },
+    {
+     "text": "de",
+     "startMs": 7241,
+     "endMs": 7311
+    },
+    {
+     "text": "Notas.",
+     "startMs": 7369,
+     "endMs": 7868
+    },
+    {
+     "text": "Procure",
+     "startMs": 8077,
+     "endMs": 8576
+    },
+    {
+     "text": "a",
+     "startMs": 8600,
+     "endMs": 8623
+    },
+    {
+     "text": "linha",
+     "startMs": 8669,
+     "endMs": 8878
+    },
+    {
+     "text": "GGUF_FILE,",
+     "startMs": 8960,
+     "endMs": 10598
+    },
+    {
+     "text": "e",
+     "startMs": 10727,
+     "endMs": 10847
+    },
+    {
+     "text": "troque",
+     "startMs": 10917,
+     "endMs": 11230
+    },
+    {
+     "text": "o",
+     "startMs": 11253,
+     "endMs": 11276
+    },
+    {
+     "text": "final",
+     "startMs": 11323,
+     "endMs": 11636
+    },
+    {
+     "text": "para",
+     "startMs": 11683,
+     "endMs": 11857
+    },
+    {
+     "text": "Q4_K_M.",
+     "startMs": 11903,
+     "endMs": 13459
+    },
+    {
+     "text": "É",
+     "startMs": 13702,
+     "endMs": 13772
+    },
+    {
+     "text": "uma",
+     "startMs": 13830,
+     "endMs": 13946
+    },
+    {
+     "text": "versão",
+     "startMs": 13993,
+     "endMs": 14306
+    },
+    {
+     "text": "menor",
+     "startMs": 14341,
+     "endMs": 14678
+    },
+    {
+     "text": "do",
+     "startMs": 14736,
+     "endMs": 14794
+    },
+    {
+     "text": "modelo,",
+     "startMs": 14852,
+     "endMs": 15270
+    },
+    {
+     "text": "que",
+     "startMs": 15293,
+     "endMs": 15386
+    },
+    {
+     "text": "cabe",
+     "startMs": 15444,
+     "endMs": 15688
+    },
+    {
+     "text": "na",
+     "startMs": 15723,
+     "endMs": 15804
+    },
+    {
+     "text": "sua",
+     "startMs": 15850,
+     "endMs": 16036
+    },
+    {
+     "text": "placa,",
+     "startMs": 16094,
+     "endMs": 16408
+    },
+    {
+     "text": "com",
+     "startMs": 16442,
+     "endMs": 16559
+    },
+    {
+     "text": "quase",
+     "startMs": 16617,
+     "endMs": 16884
+    },
+    {
+     "text": "a",
+     "startMs": 16918,
+     "endMs": 16942
+    },
+    {
+     "text": "mesma",
+     "startMs": 16988,
+     "endMs": 17243
+    },
+    {
+     "text": "qualidade.",
+     "startMs": 17278,
+     "endMs": 18288
+    }
+   ]
+  },
+  {
+   "id": "s08-ligar",
+   "audio": "audio/s08-ligar.mp3",
+   "durationMs": 25859,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 383
+    },
+    {
+     "text": "três:",
+     "startMs": 430,
+     "endMs": 931
+    },
+    {
+     "text": "ligar",
+     "startMs": 1109,
+     "endMs": 1411
+    },
+    {
+     "text": "o",
+     "startMs": 1446,
+     "endMs": 1493
+    },
+    {
+     "text": "servidor.",
+     "startMs": 1562,
+     "endMs": 2224
+    },
+    {
+     "text": "Volte",
+     "startMs": 2503,
+     "endMs": 2816
+    },
+    {
+     "text": "para",
+     "startMs": 2862,
+     "endMs": 3025
+    },
+    {
+     "text": "a",
+     "startMs": 3048,
+     "endMs": 3652
+    },
+    {
+     "text": "pasta",
+     "startMs": 3722,
+     "endMs": 4047
+    },
+    {
+     "text": "principal",
+     "startMs": 4093,
+     "endMs": 4755
+    },
+    {
+     "text": "e",
+     "startMs": 4825,
+     "endMs": 4941
+    },
+    {
+     "text": "dê",
+     "startMs": 5010,
+     "endMs": 5103
+    },
+    {
+     "text": "dois",
+     "startMs": 5150,
+     "endMs": 5452
+    },
+    {
+     "text": "cliques",
+     "startMs": 5510,
+     "endMs": 5928
+    },
+    {
+     "text": "em",
+     "startMs": 5997,
+     "endMs": 6090
+    },
+    {
+     "text": "start.bat.",
+     "startMs": 6206,
+     "endMs": 7390
+    },
+    {
+     "text": "Vai",
+     "startMs": 7715,
+     "endMs": 7913
+    },
+    {
+     "text": "abrir",
+     "startMs": 7948,
+     "endMs": 8157
+    },
+    {
+     "text": "uma",
+     "startMs": 8180,
+     "endMs": 8319
+    },
+    {
+     "text": "janela",
+     "startMs": 8377,
+     "endMs": 8691
+    },
+    {
+     "text": "preta,",
+     "startMs": 8749,
+     "endMs": 9271
+    },
+    {
+     "text": "que",
+     "startMs": 9364,
+     "endMs": 9492
+    },
+    {
+     "text": "é",
+     "startMs": 9515,
+     "endMs": 9538
+    },
+    {
+     "text": "o",
+     "startMs": 9596,
+     "endMs": 9631
+    },
+    {
+     "text": "servidor:",
+     "startMs": 9678,
+     "endMs": 10318
+    },
+    {
+     "text": "deixe",
+     "startMs": 10532,
+     "endMs": 10880
+    },
+    {
+     "text": "ela",
+     "startMs": 10903,
+     "endMs": 11042
+    },
+    {
+     "text": "aberta.",
+     "startMs": 11066,
+     "endMs": 11565
+    },
+    {
+     "text": "E",
+     "startMs": 11809,
+     "endMs": 11901
+    },
+    {
+     "text": "o",
+     "startMs": 11960,
+     "endMs": 11983
+    },
+    {
+     "text": "navegador",
+     "startMs": 12029,
+     "endMs": 12610
+    },
+    {
+     "text": "abre",
+     "startMs": 12633,
+     "endMs": 12842
+    },
+    {
+     "text": "o",
+     "startMs": 12865,
+     "endMs": 12888
+    },
+    {
+     "text": "painel",
+     "startMs": 12935,
+     "endMs": 13295
+    },
+    {
+     "text": "sozinho.",
+     "startMs": 13353,
+     "endMs": 14119
+    },
+    {
+     "text": "Clique",
+     "startMs": 14363,
+     "endMs": 14827
+    },
+    {
+     "text": "em",
+     "startMs": 14920,
+     "endMs": 15117
+    },
+    {
+     "text": "Iniciar",
+     "startMs": 15233,
+     "endMs": 15849
+    },
+    {
+     "text": "worker.",
+     "startMs": 15895,
+     "endMs": 16480
+    },
+    {
+     "text": "Em",
+     "startMs": 16768,
+     "endMs": 16925
+    },
+    {
+     "text": "menos",
+     "startMs": 16948,
+     "endMs": 17227
+    },
+    {
+     "text": "de",
+     "startMs": 17250,
+     "endMs": 17308
+    },
+    {
+     "text": "um",
+     "startMs": 17366,
+     "endMs": 17447
+    },
+    {
+     "text": "minuto,",
+     "startMs": 17471,
+     "endMs": 17947
+    },
+    {
+     "text": "os",
+     "startMs": 17993,
+     "endMs": 18132
+    },
+    {
+     "text": "indicadores",
+     "startMs": 18202,
+     "endMs": 18783
+    },
+    {
+     "text": "no",
+     "startMs": 18829,
+     "endMs": 18910
+    },
+    {
+     "text": "topo",
+     "startMs": 18980,
+     "endMs": 19293
+    },
+    {
+     "text": "ficam",
+     "startMs": 19351,
+     "endMs": 19630
+    },
+    {
+     "text": "verdes:",
+     "startMs": 19700,
+     "endMs": 20283
+    },
+    {
+     "text": "worker",
+     "startMs": 20448,
+     "endMs": 20867
+    },
+    {
+     "text": "rodando,",
+     "startMs": 20902,
+     "endMs": 21598
+    },
+    {
+     "text": "e",
+     "startMs": 21668,
+     "endMs": 21784
+    },
+    {
+     "text": "motor",
+     "startMs": 21842,
+     "endMs": 22179
+    },
+    {
+     "text": "pronto.",
+     "startMs": 22237,
+     "endMs": 22794
+    },
+    {
+     "text": "Pronto:",
+     "startMs": 23003,
+     "endMs": 23525
+    },
+    {
+     "text": "o",
+     "startMs": 23676,
+     "endMs": 23758
+    },
+    {
+     "text": "seu",
+     "startMs": 23827,
+     "endMs": 23955
+    },
+    {
+     "text": "modelo",
+     "startMs": 24001,
+     "endMs": 24419
+    },
+    {
+     "text": "está",
+     "startMs": 24443,
+     "endMs": 24640
+    },
+    {
+     "text": "funcionando.",
+     "startMs": 24710,
+     "endMs": 25859
+    }
+   ]
+  },
+  {
+   "id": "s09-chave",
+   "audio": "audio/s09-chave.mp3",
+   "durationMs": 16645,
+   "words": [
+    {
+     "text": "Na",
+     "startMs": 0,
+     "endMs": 174
+    },
+    {
+     "text": "primeira",
+     "startMs": 209,
+     "endMs": 534
+    },
+    {
+     "text": "vez,",
+     "startMs": 592,
+     "endMs": 929
+    },
+    {
+     "text": "o",
+     "startMs": 1010,
+     "endMs": 1068
+    },
+    {
+     "text": "servidor",
+     "startMs": 1126,
+     "endMs": 1556
+    },
+    {
+     "text": "cria",
+     "startMs": 1591,
+     "endMs": 1834
+    },
+    {
+     "text": "uma",
+     "startMs": 1858,
+     "endMs": 2009
+    },
+    {
+     "text": "chave",
+     "startMs": 2055,
+     "endMs": 2357
+    },
+    {
+     "text": "secreta,",
+     "startMs": 2380,
+     "endMs": 3065
+    },
+    {
+     "text": "chamada",
+     "startMs": 3158,
+     "endMs": 3773
+    },
+    {
+     "text": "API key.",
+     "startMs": 3866,
+     "endMs": 4992
+    },
+    {
+     "text": "Ela",
+     "startMs": 5271,
+     "endMs": 5492
+    },
+    {
+     "text": "funciona",
+     "startMs": 5538,
+     "endMs": 6107
+    },
+    {
+     "text": "como",
+     "startMs": 6165,
+     "endMs": 6397
+    },
+    {
+     "text": "uma",
+     "startMs": 6420,
+     "endMs": 6594
+    },
+    {
+     "text": "senha:",
+     "startMs": 6664,
+     "endMs": 7203
+    },
+    {
+     "text": "todo",
+     "startMs": 7348,
+     "endMs": 7609
+    },
+    {
+     "text": "programa",
+     "startMs": 7655,
+     "endMs": 8073
+    },
+    {
+     "text": "que",
+     "startMs": 8108,
+     "endMs": 8190
+    },
+    {
+     "text": "for",
+     "startMs": 8259,
+     "endMs": 8410
+    },
+    {
+     "text": "usar",
+     "startMs": 8457,
+     "endMs": 8724
+    },
+    {
+     "text": "o",
+     "startMs": 8782,
+     "endMs": 8805
+    },
+    {
+     "text": "seu",
+     "startMs": 8875,
+     "endMs": 9014
+    },
+    {
+     "text": "modelo",
+     "startMs": 9060,
+     "endMs": 9467
+    },
+    {
+     "text": "precisa",
+     "startMs": 9513,
+     "endMs": 10070
+    },
+    {
+     "text": "dela.",
+     "startMs": 10128,
+     "endMs": 10593
+    },
+    {
+     "text": "Guarde",
+     "startMs": 10802,
+     "endMs": 11243
+    },
+    {
+     "text": "essa",
+     "startMs": 11289,
+     "endMs": 11475
+    },
+    {
+     "text": "chave,",
+     "startMs": 11533,
+     "endMs": 11974
+    },
+    {
+     "text": "e",
+     "startMs": 12021,
+     "endMs": 12102
+    },
+    {
+     "text": "não",
+     "startMs": 12160,
+     "endMs": 12311
+    },
+    {
+     "text": "mostre",
+     "startMs": 12357,
+     "endMs": 12729
+    },
+    {
+     "text": "para",
+     "startMs": 12787,
+     "endMs": 12973
+    },
+    {
+     "text": "ninguém.",
+     "startMs": 13019,
+     "endMs": 13495
+    },
+    {
+     "text": "E,",
+     "startMs": 13704,
+     "endMs": 13867
+    },
+    {
+     "text": "para",
+     "startMs": 13890,
+     "endMs": 14076
+    },
+    {
+     "text": "desligar",
+     "startMs": 14122,
+     "endMs": 14558
+    },
+    {
+     "text": "tudo,",
+     "startMs": 14617,
+     "endMs": 14950
+    },
+    {
+     "text": "é",
+     "startMs": 15020,
+     "endMs": 15066
+    },
+    {
+     "text": "só",
+     "startMs": 15147,
+     "endMs": 15263
+    },
+    {
+     "text": "fechar",
+     "startMs": 15345,
+     "endMs": 15681
+    },
+    {
+     "text": "a",
+     "startMs": 15728,
+     "endMs": 15751
+    },
+    {
+     "text": "janela",
+     "startMs": 15797,
+     "endMs": 16123
+    },
+    {
+     "text": "preta.",
+     "startMs": 16169,
+     "endMs": 16645
+    }
+   ]
+  },
+  {
+   "id": "s10-painel",
+   "audio": "audio/s10-painel.mp3",
+   "durationMs": 30217,
+   "words": [
+    {
+     "text": "Agora,",
+     "startMs": 0,
+     "endMs": 557
+    },
+    {
+     "text": "um",
+     "startMs": 639,
+     "endMs": 731
+    },
+    {
+     "text": "tour",
+     "startMs": 789,
+     "endMs": 952
+    },
+    {
+     "text": "rápido",
+     "startMs": 998,
+     "endMs": 1347
+    },
+    {
+     "text": "pelo",
+     "startMs": 1393,
+     "endMs": 1567
+    },
+    {
+     "text": "painel.",
+     "startMs": 1614,
+     "endMs": 2090
+    },
+    {
+     "text": "Na",
+     "startMs": 2408,
+     "endMs": 2602
+    },
+    {
+     "text": "aba",
+     "startMs": 2625,
+     "endMs": 2788
+    },
+    {
+     "text": "Estado,",
+     "startMs": 2822,
+     "endMs": 3275
+    },
+    {
+     "text": "você",
+     "startMs": 3299,
+     "endMs": 3496
+    },
+    {
+     "text": "vê",
+     "startMs": 3566,
+     "endMs": 3670
+    },
+    {
+     "text": "se",
+     "startMs": 3716,
+     "endMs": 3809
+    },
+    {
+     "text": "tudo",
+     "startMs": 3867,
+     "endMs": 4146
+    },
+    {
+     "text": "está",
+     "startMs": 4169,
+     "endMs": 4332
+    },
+    {
+     "text": "funcionando,",
+     "startMs": 4401,
+     "endMs": 5290
+    },
+    {
+     "text": "e",
+     "startMs": 5408,
+     "endMs": 5519
+    },
+    {
+     "text": "quanto",
+     "startMs": 5589,
+     "endMs": 5833
+    },
+    {
+     "text": "da",
+     "startMs": 5879,
+     "endMs": 5972
+    },
+    {
+     "text": "placa",
+     "startMs": 6018,
+     "endMs": 6297
+    },
+    {
+     "text": "está",
+     "startMs": 6344,
+     "endMs": 6553
+    },
+    {
+     "text": "em",
+     "startMs": 6622,
+     "endMs": 6692
+    },
+    {
+     "text": "uso.",
+     "startMs": 6750,
+     "endMs": 7176
+    },
+    {
+     "text": "Na",
+     "startMs": 7485,
+     "endMs": 7682
+    },
+    {
+     "text": "aba",
+     "startMs": 7705,
+     "endMs": 7891
+    },
+    {
+     "text": "Modelo,",
+     "startMs": 7937,
+     "endMs": 8529
+    },
+    {
+     "text": "você",
+     "startMs": 8622,
+     "endMs": 8855
+    },
+    {
+     "text": "escolhe",
+     "startMs": 8913,
+     "endMs": 9272
+    },
+    {
+     "text": "qual",
+     "startMs": 9342,
+     "endMs": 9528
+    },
+    {
+     "text": "modelo",
+     "startMs": 9574,
+     "endMs": 10039
+    },
+    {
+     "text": "usar,",
+     "startMs": 10062,
+     "endMs": 10480
+    },
+    {
+     "text": "e",
+     "startMs": 10573,
+     "endMs": 10689
+    },
+    {
+     "text": "o",
+     "startMs": 10735,
+     "endMs": 10770
+    },
+    {
+     "text": "painel",
+     "startMs": 10817,
+     "endMs": 11130
+    },
+    {
+     "text": "avisa",
+     "startMs": 11188,
+     "endMs": 11560
+    },
+    {
+     "text": "se",
+     "startMs": 11606,
+     "endMs": 11687
+    },
+    {
+     "text": "ele",
+     "startMs": 11711,
+     "endMs": 11838
+    },
+    {
+     "text": "cabe",
+     "startMs": 11884,
+     "endMs": 12128
+    },
+    {
+     "text": "na",
+     "startMs": 12151,
+     "endMs": 12233
+    },
+    {
+     "text": "sua",
+     "startMs": 12291,
+     "endMs": 12476
+    },
+    {
+     "text": "placa.",
+     "startMs": 12523,
+     "endMs": 12942
+    },
+    {
+     "text": "Na",
+     "startMs": 13267,
+     "endMs": 13567
+    },
+    {
+     "text": "aba",
+     "startMs": 13591,
+     "endMs": 13811
+    },
+    {
+     "text": "Configuração",
+     "startMs": 13881,
+     "endMs": 14844
+    },
+    {
+     "text": "ficam",
+     "startMs": 14914,
+     "endMs": 15239
+    },
+    {
+     "text": "todas",
+     "startMs": 15332,
+     "endMs": 15657
+    },
+    {
+     "text": "as",
+     "startMs": 15727,
+     "endMs": 15808
+    },
+    {
+     "text": "opções,",
+     "startMs": 15889,
+     "endMs": 16447
+    },
+    {
+     "text": "e",
+     "startMs": 16505,
+     "endMs": 16621
+    },
+    {
+     "text": "cada",
+     "startMs": 16667,
+     "endMs": 16911
+    },
+    {
+     "text": "campo",
+     "startMs": 16969,
+     "endMs": 17213
+    },
+    {
+     "text": "tem",
+     "startMs": 17259,
+     "endMs": 17387
+    },
+    {
+     "text": "um",
+     "startMs": 17410,
+     "endMs": 17457
+    },
+    {
+     "text": "botão",
+     "startMs": 17515,
+     "endMs": 17863
+    },
+    {
+     "text": "de",
+     "startMs": 17898,
+     "endMs": 17956
+    },
+    {
+     "text": "ajuda",
+     "startMs": 17991,
+     "endMs": 18362
+    },
+    {
+     "text": "explicando",
+     "startMs": 18386,
+     "endMs": 18943
+    },
+    {
+     "text": "o",
+     "startMs": 18966,
+     "endMs": 18989
+    },
+    {
+     "text": "que",
+     "startMs": 19059,
+     "endMs": 19187
+    },
+    {
+     "text": "ele",
+     "startMs": 19221,
+     "endMs": 19361
+    },
+    {
+     "text": "faz.",
+     "startMs": 19407,
+     "endMs": 19867
+    },
+    {
+     "text": "Na",
+     "startMs": 20196,
+     "endMs": 20461
+    },
+    {
+     "text": "aba",
+     "startMs": 20485,
+     "endMs": 20705
+    },
+    {
+     "text": "Perfis,",
+     "startMs": 20763,
+     "endMs": 21402
+    },
+    {
+     "text": "você",
+     "startMs": 21518,
+     "endMs": 21785
+    },
+    {
+     "text": "aplica",
+     "startMs": 21855,
+     "endMs": 22191
+    },
+    {
+     "text": "configurações",
+     "startMs": 22226,
+     "endMs": 22934
+    },
+    {
+     "text": "prontas",
+     "startMs": 22992,
+     "endMs": 23352
+    },
+    {
+     "text": "com",
+     "startMs": 23422,
+     "endMs": 23561
+    },
+    {
+     "text": "um",
+     "startMs": 23584,
+     "endMs": 23643
+    },
+    {
+     "text": "clique.",
+     "startMs": 23701,
+     "endMs": 24107
+    },
+    {
+     "text": "E",
+     "startMs": 24153,
+     "endMs": 24223
+    },
+    {
+     "text": "na",
+     "startMs": 24316,
+     "endMs": 24548
+    },
+    {
+     "text": "aba",
+     "startMs": 24571,
+     "endMs": 24804
+    },
+    {
+     "text": "Log,",
+     "startMs": 24862,
+     "endMs": 25343
+    },
+    {
+     "text": "você",
+     "startMs": 25482,
+     "endMs": 25747
+    },
+    {
+     "text": "acompanha",
+     "startMs": 25817,
+     "endMs": 26293
+    },
+    {
+     "text": "tudo",
+     "startMs": 26339,
+     "endMs": 26560
+    },
+    {
+     "text": "o",
+     "startMs": 26583,
+     "endMs": 26606
+    },
+    {
+     "text": "que",
+     "startMs": 26664,
+     "endMs": 26780
+    },
+    {
+     "text": "acontece,",
+     "startMs": 26826,
+     "endMs": 27569
+    },
+    {
+     "text": "o",
+     "startMs": 27697,
+     "endMs": 27767
+    },
+    {
+     "text": "que",
+     "startMs": 27837,
+     "endMs": 27941
+    },
+    {
+     "text": "ajuda",
+     "startMs": 27987,
+     "endMs": 28313
+    },
+    {
+     "text": "muito",
+     "startMs": 28371,
+     "endMs": 28684
+    },
+    {
+     "text": "quando",
+     "startMs": 28707,
+     "endMs": 28951
+    },
+    {
+     "text": "algo",
+     "startMs": 29009,
+     "endMs": 29206
+    },
+    {
+     "text": "dá",
+     "startMs": 29253,
+     "endMs": 29334
+    },
+    {
+     "text": "errado.",
+     "startMs": 29392,
+     "endMs": 30217
+    }
+   ]
+  },
+  {
+   "id": "s11-testar",
+   "audio": "audio/s11-testar.mp3",
+   "durationMs": 17372,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 360
+    },
+    {
+     "text": "quatro:",
+     "startMs": 418,
+     "endMs": 900
+    },
+    {
+     "text": "testar.",
+     "startMs": 1060,
+     "endMs": 1743
+    },
+    {
+     "text": "Abra",
+     "startMs": 2046,
+     "endMs": 2447
+    },
+    {
+     "text": "a",
+     "startMs": 2470,
+     "endMs": 2493
+    },
+    {
+     "text": "aba",
+     "startMs": 2528,
+     "endMs": 2853
+    },
+    {
+     "text": "Acesso,",
+     "startMs": 2911,
+     "endMs": 3624
+    },
+    {
+     "text": "e",
+     "startMs": 3758,
+     "endMs": 3903
+    },
+    {
+     "text": "clique",
+     "startMs": 3961,
+     "endMs": 4367
+    },
+    {
+     "text": "em",
+     "startMs": 4476,
+     "endMs": 4659
+    },
+    {
+     "text": "Testar",
+     "startMs": 4740,
+     "endMs": 5170
+    },
+    {
+     "text": "rede",
+     "startMs": 5228,
+     "endMs": 5460
+    },
+    {
+     "text": "local.",
+     "startMs": 5518,
+     "endMs": 6065
+    },
+    {
+     "text": "Se",
+     "startMs": 6389,
+     "endMs": 6528
+    },
+    {
+     "text": "aparecer",
+     "startMs": 6574,
+     "endMs": 7062
+    },
+    {
+     "text": "um",
+     "startMs": 7120,
+     "endMs": 7166
+    },
+    {
+     "text": "sinal",
+     "startMs": 7201,
+     "endMs": 7468
+    },
+    {
+     "text": "de",
+     "startMs": 7526,
+     "endMs": 7596
+    },
+    {
+     "text": "certo,",
+     "startMs": 7654,
+     "endMs": 8072
+    },
+    {
+     "text": "com",
+     "startMs": 8119,
+     "endMs": 8293
+    },
+    {
+     "text": "o",
+     "startMs": 8316,
+     "endMs": 8339
+    },
+    {
+     "text": "tempo",
+     "startMs": 8386,
+     "endMs": 8664
+    },
+    {
+     "text": "de",
+     "startMs": 8699,
+     "endMs": 8769
+    },
+    {
+     "text": "resposta,",
+     "startMs": 8827,
+     "endMs": 9601
+    },
+    {
+     "text": "o",
+     "startMs": 9761,
+     "endMs": 9836
+    },
+    {
+     "text": "seu",
+     "startMs": 9906,
+     "endMs": 10045
+    },
+    {
+     "text": "servidor",
+     "startMs": 10092,
+     "endMs": 10556
+    },
+    {
+     "text": "está",
+     "startMs": 10579,
+     "endMs": 10800
+    },
+    {
+     "text": "respondendo.",
+     "startMs": 10858,
+     "endMs": 11709
+    },
+    {
+     "text": "Quem",
+     "startMs": 11996,
+     "endMs": 12190
+    },
+    {
+     "text": "gosta",
+     "startMs": 12248,
+     "endMs": 12619
+    },
+    {
+     "text": "de",
+     "startMs": 12666,
+     "endMs": 12735
+    },
+    {
+     "text": "terminal",
+     "startMs": 12793,
+     "endMs": 13369
+    },
+    {
+     "text": "também",
+     "startMs": 13458,
+     "endMs": 13826
+    },
+    {
+     "text": "pode",
+     "startMs": 13884,
+     "endMs": 14151
+    },
+    {
+     "text": "testar",
+     "startMs": 14209,
+     "endMs": 14662
+    },
+    {
+     "text": "com",
+     "startMs": 14709,
+     "endMs": 14859
+    },
+    {
+     "text": "o",
+     "startMs": 14883,
+     "endMs": 14906
+    },
+    {
+     "text": "comando",
+     "startMs": 14952,
+     "endMs": 15394
+    },
+    {
+     "text": "curl,",
+     "startMs": 15475,
+     "endMs": 15944
+    },
+    {
+     "text": "que",
+     "startMs": 16098,
+     "endMs": 16188
+    },
+    {
+     "text": "está",
+     "startMs": 16211,
+     "endMs": 16420
+    },
+    {
+     "text": "no",
+     "startMs": 16490,
+     "endMs": 16571
+    },
+    {
+     "text": "guia.",
+     "startMs": 16629,
+     "endMs": 17372
+    }
+   ]
+  },
+  {
+   "id": "s12-rede-casa",
+   "audio": "audio/s12-rede-casa.mp3",
+   "durationMs": 21583,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 406
+    },
+    {
+     "text": "cinco:",
+     "startMs": 453,
+     "endMs": 971
+    },
+    {
+     "text": "usar",
+     "startMs": 1132,
+     "endMs": 1451
+    },
+    {
+     "text": "em",
+     "startMs": 1497,
+     "endMs": 1544
+    },
+    {
+     "text": "outros",
+     "startMs": 1602,
+     "endMs": 1869
+    },
+    {
+     "text": "computadores",
+     "startMs": 1915,
+     "endMs": 2589
+    },
+    {
+     "text": "da",
+     "startMs": 2624,
+     "endMs": 2716
+    },
+    {
+     "text": "sua",
+     "startMs": 2786,
+     "endMs": 3030
+    },
+    {
+     "text": "casa.",
+     "startMs": 3076,
+     "endMs": 3622
+    },
+    {
+     "text": "Na",
+     "startMs": 3901,
+     "endMs": 4040
+    },
+    {
+     "text": "pasta",
+     "startMs": 4110,
+     "endMs": 4470
+    },
+    {
+     "text": "firebase",
+     "startMs": 4551,
+     "endMs": 5271
+    },
+    {
+     "text": "worker,",
+     "startMs": 5340,
+     "endMs": 5907
+    },
+    {
+     "text": "clique",
+     "startMs": 6071,
+     "endMs": 6341
+    },
+    {
+     "text": "com",
+     "startMs": 6399,
+     "endMs": 6527
+    },
+    {
+     "text": "o",
+     "startMs": 6550,
+     "endMs": 6573
+    },
+    {
+     "text": "botão",
+     "startMs": 6608,
+     "endMs": 6933
+    },
+    {
+     "text": "direito",
+     "startMs": 6968,
+     "endMs": 7328
+    },
+    {
+     "text": "em",
+     "startMs": 7351,
+     "endMs": 7409
+    },
+    {
+     "text": "firewall_api.bat,",
+     "startMs": 7491,
+     "endMs": 9633
+    },
+    {
+     "text": "e",
+     "startMs": 9783,
+     "endMs": 9920
+    },
+    {
+     "text": "escolha",
+     "startMs": 9966,
+     "endMs": 10431
+    },
+    {
+     "text": "Executar",
+     "startMs": 10524,
+     "endMs": 11081
+    },
+    {
+     "text": "como",
+     "startMs": 11127,
+     "endMs": 11290
+    },
+    {
+     "text": "administrador.",
+     "startMs": 11313,
+     "endMs": 12184
+    },
+    {
+     "text": "Isso",
+     "startMs": 12428,
+     "endMs": 12683
+    },
+    {
+     "text": "libera",
+     "startMs": 12729,
+     "endMs": 13055
+    },
+    {
+     "text": "a",
+     "startMs": 13078,
+     "endMs": 13101
+    },
+    {
+     "text": "porta",
+     "startMs": 13171,
+     "endMs": 13542
+    },
+    {
+     "text": "no",
+     "startMs": 13589,
+     "endMs": 13670
+    },
+    {
+     "text": "firewall",
+     "startMs": 13751,
+     "endMs": 14343
+    },
+    {
+     "text": "do",
+     "startMs": 14413,
+     "endMs": 14494
+    },
+    {
+     "text": "Windows.",
+     "startMs": 14541,
+     "endMs": 15151
+    },
+    {
+     "text": "Depois,",
+     "startMs": 15452,
+     "endMs": 15997
+    },
+    {
+     "text": "nos",
+     "startMs": 16020,
+     "endMs": 16148
+    },
+    {
+     "text": "outros",
+     "startMs": 16229,
+     "endMs": 16449
+    },
+    {
+     "text": "computadores,",
+     "startMs": 16496,
+     "endMs": 17343
+    },
+    {
+     "text": "use",
+     "startMs": 17401,
+     "endMs": 17657
+    },
+    {
+     "text": "o",
+     "startMs": 17680,
+     "endMs": 17703
+    },
+    {
+     "text": "endereço",
+     "startMs": 17750,
+     "endMs": 18237
+    },
+    {
+     "text": "da",
+     "startMs": 18284,
+     "endMs": 18377
+    },
+    {
+     "text": "rede",
+     "startMs": 18435,
+     "endMs": 18632
+    },
+    {
+     "text": "local,",
+     "startMs": 18690,
+     "endMs": 19155
+    },
+    {
+     "text": "que",
+     "startMs": 19271,
+     "endMs": 19375
+    },
+    {
+     "text": "aparece",
+     "startMs": 19422,
+     "endMs": 19956
+    },
+    {
+     "text": "na",
+     "startMs": 20002,
+     "endMs": 20118
+    },
+    {
+     "text": "aba",
+     "startMs": 20141,
+     "endMs": 20485
+    },
+    {
+     "text": "Acesso.",
+     "startMs": 20554,
+     "endMs": 21582
+    }
+   ]
+  },
+  {
+   "id": "s13-ngrok-conta",
+   "audio": "audio/s13-ngrok-conta.mp3",
+   "durationMs": 22021,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 395
+    },
+    {
+     "text": "seis:",
+     "startMs": 464,
+     "endMs": 882
+    },
+    {
+     "text": "usar",
+     "startMs": 998,
+     "endMs": 1277
+    },
+    {
+     "text": "de",
+     "startMs": 1312,
+     "endMs": 1393
+    },
+    {
+     "text": "qualquer",
+     "startMs": 1440,
+     "endMs": 1823
+    },
+    {
+     "text": "lugar,",
+     "startMs": 1869,
+     "endMs": 2218
+    },
+    {
+     "text": "pela",
+     "startMs": 2264,
+     "endMs": 2485
+    },
+    {
+     "text": "internet.",
+     "startMs": 2508,
+     "endMs": 3204
+    },
+    {
+     "text": "Para",
+     "startMs": 3448,
+     "endMs": 3680
+    },
+    {
+     "text": "isso,",
+     "startMs": 3738,
+     "endMs": 3994
+    },
+    {
+     "text": "usamos",
+     "startMs": 4052,
+     "endMs": 4516
+    },
+    {
+     "text": "o",
+     "startMs": 4609,
+     "endMs": 4644
+    },
+    {
+     "text": "ngrok,",
+     "startMs": 4714,
+     "endMs": 5294
+    },
+    {
+     "text": "que",
+     "startMs": 5422,
+     "endMs": 5538
+    },
+    {
+     "text": "é",
+     "startMs": 5608,
+     "endMs": 5631
+    },
+    {
+     "text": "gratuito.",
+     "startMs": 5700,
+     "endMs": 6558
+    },
+    {
+     "text": "Crie",
+     "startMs": 6829,
+     "endMs": 7107
+    },
+    {
+     "text": "uma",
+     "startMs": 7130,
+     "endMs": 7293
+    },
+    {
+     "text": "conta",
+     "startMs": 7351,
+     "endMs": 7629
+    },
+    {
+     "text": "no",
+     "startMs": 7664,
+     "endMs": 7745
+    },
+    {
+     "text": "site",
+     "startMs": 7815,
+     "endMs": 8187
+    },
+    {
+     "text": "ngrok.com.",
+     "startMs": 8256,
+     "endMs": 9870
+    },
+    {
+     "text": "No",
+     "startMs": 10044,
+     "endMs": 10172
+    },
+    {
+     "text": "painel",
+     "startMs": 10230,
+     "endMs": 10590
+    },
+    {
+     "text": "do",
+     "startMs": 10648,
+     "endMs": 10741
+    },
+    {
+     "text": "ngrok,",
+     "startMs": 10810,
+     "endMs": 11412
+    },
+    {
+     "text": "abra",
+     "startMs": 11578,
+     "endMs": 11983
+    },
+    {
+     "text": "Your",
+     "startMs": 12094,
+     "endMs": 12372
+    },
+    {
+     "text": "Authtoken,",
+     "startMs": 12465,
+     "endMs": 13295
+    },
+    {
+     "text": "e",
+     "startMs": 13446,
+     "endMs": 13548
+    },
+    {
+     "text": "copie",
+     "startMs": 13618,
+     "endMs": 14001
+    },
+    {
+     "text": "o",
+     "startMs": 14024,
+     "endMs": 14059
+    },
+    {
+     "text": "seu",
+     "startMs": 14117,
+     "endMs": 14268
+    },
+    {
+     "text": "token.",
+     "startMs": 14326,
+     "endMs": 14790
+    },
+    {
+     "text": "Depois,",
+     "startMs": 14999,
+     "endMs": 15568
+    },
+    {
+     "text": "abra",
+     "startMs": 15719,
+     "endMs": 16009
+    },
+    {
+     "text": "Domains,",
+     "startMs": 16067,
+     "endMs": 16692
+    },
+    {
+     "text": "e",
+     "startMs": 16830,
+     "endMs": 16936
+    },
+    {
+     "text": "pegue",
+     "startMs": 16994,
+     "endMs": 17215
+    },
+    {
+     "text": "o",
+     "startMs": 17238,
+     "endMs": 17261
+    },
+    {
+     "text": "seu",
+     "startMs": 17319,
+     "endMs": 17424
+    },
+    {
+     "text": "domínio",
+     "startMs": 17470,
+     "endMs": 17784
+    },
+    {
+     "text": "fixo",
+     "startMs": 17842,
+     "endMs": 18120
+    },
+    {
+     "text": "gratuito.",
+     "startMs": 18167,
+     "endMs": 18736
+    },
+    {
+     "text": "Ele",
+     "startMs": 18782,
+     "endMs": 18945
+    },
+    {
+     "text": "termina",
+     "startMs": 18991,
+     "endMs": 19363
+    },
+    {
+     "text": "em",
+     "startMs": 19386,
+     "endMs": 19444
+    },
+    {
+     "text": "ngrok-free.dev.",
+     "startMs": 19560,
+     "endMs": 22021
+    }
+   ]
+  },
+  {
+   "id": "s14-ngrok-arquivo",
+   "audio": "audio/s14-ngrok-arquivo.mp3",
+   "durationMs": 17189,
+   "words": [
+    {
+     "text": "Agora,",
+     "startMs": 0,
+     "endMs": 580
+    },
+    {
+     "text": "baixe",
+     "startMs": 650,
+     "endMs": 1010
+    },
+    {
+     "text": "o",
+     "startMs": 1033,
+     "endMs": 1068
+    },
+    {
+     "text": "ngrok",
+     "startMs": 1126,
+     "endMs": 1503
+    },
+    {
+     "text": "para",
+     "startMs": 1552,
+     "endMs": 1726
+    },
+    {
+     "text": "Windows.",
+     "startMs": 1796,
+     "endMs": 2351
+    },
+    {
+     "text": "Crie",
+     "startMs": 2623,
+     "endMs": 3017
+    },
+    {
+     "text": "a",
+     "startMs": 3133,
+     "endMs": 3214
+    },
+    {
+     "text": "pasta",
+     "startMs": 3295,
+     "endMs": 3644
+    },
+    {
+     "text": "ngrok",
+     "startMs": 3667,
+     "endMs": 4087
+    },
+    {
+     "text": "dentro",
+     "startMs": 4192,
+     "endMs": 4518
+    },
+    {
+     "text": "do",
+     "startMs": 4576,
+     "endMs": 4645
+    },
+    {
+     "text": "projeto,",
+     "startMs": 4703,
+     "endMs": 5297
+    },
+    {
+     "text": "e",
+     "startMs": 5426,
+     "endMs": 5534
+    },
+    {
+     "text": "coloque",
+     "startMs": 5592,
+     "endMs": 5975
+    },
+    {
+     "text": "o",
+     "startMs": 5998,
+     "endMs": 6057
+    },
+    {
+     "text": "ngrok.exe",
+     "startMs": 6115,
+     "endMs": 7577
+    },
+    {
+     "text": "nela.",
+     "startMs": 7635,
+     "endMs": 8030
+    },
+    {
+     "text": "Na",
+     "startMs": 8146,
+     "endMs": 8262
+    },
+    {
+     "text": "mesma",
+     "startMs": 8320,
+     "endMs": 8611
+    },
+    {
+     "text": "pasta,",
+     "startMs": 8669,
+     "endMs": 9098
+    },
+    {
+     "text": "crie",
+     "startMs": 9122,
+     "endMs": 9331
+    },
+    {
+     "text": "um",
+     "startMs": 9354,
+     "endMs": 9423
+    },
+    {
+     "text": "arquivo",
+     "startMs": 9481,
+     "endMs": 9865
+    },
+    {
+     "text": "chamado",
+     "startMs": 9911,
+     "endMs": 10410
+    },
+    {
+     "text": "ngrok.yml.",
+     "startMs": 10492,
+     "endMs": 12340
+    },
+    {
+     "text": "Cole",
+     "startMs": 12620,
+     "endMs": 12951
+    },
+    {
+     "text": "este",
+     "startMs": 12974,
+     "endMs": 13125
+    },
+    {
+     "text": "modelo,",
+     "startMs": 13183,
+     "endMs": 13729
+    },
+    {
+     "text": "e",
+     "startMs": 13845,
+     "endMs": 13961
+    },
+    {
+     "text": "troque",
+     "startMs": 14019,
+     "endMs": 14286
+    },
+    {
+     "text": "só",
+     "startMs": 14321,
+     "endMs": 14448
+    },
+    {
+     "text": "duas",
+     "startMs": 14518,
+     "endMs": 14762
+    },
+    {
+     "text": "coisas:",
+     "startMs": 14831,
+     "endMs": 15168
+    },
+    {
+     "text": "o",
+     "startMs": 15261,
+     "endMs": 15354
+    },
+    {
+     "text": "seu",
+     "startMs": 15435,
+     "endMs": 15644
+    },
+    {
+     "text": "token,",
+     "startMs": 15737,
+     "endMs": 16201
+    },
+    {
+     "text": "e",
+     "startMs": 16236,
+     "endMs": 16352
+    },
+    {
+     "text": "o",
+     "startMs": 16410,
+     "endMs": 16457
+    },
+    {
+     "text": "seu",
+     "startMs": 16503,
+     "endMs": 16631
+    },
+    {
+     "text": "domínio.",
+     "startMs": 16689,
+     "endMs": 17188
+    }
+   ]
+  },
+  {
+   "id": "s15-ngrok-painel",
+   "audio": "audio/s15-ngrok-painel.mp3",
+   "durationMs": 25650,
+   "words": [
+    {
+     "text": "Volte",
+     "startMs": 0,
+     "endMs": 395
+    },
+    {
+     "text": "ao",
+     "startMs": 418,
+     "endMs": 476
+    },
+    {
+     "text": "painel,",
+     "startMs": 534,
+     "endMs": 1068
+    },
+    {
+     "text": "na",
+     "startMs": 1219,
+     "endMs": 1358
+    },
+    {
+     "text": "aba",
+     "startMs": 1393,
+     "endMs": 1579
+    },
+    {
+     "text": "Configuração,",
+     "startMs": 1625,
+     "endMs": 2392
+    },
+    {
+     "text": "seção",
+     "startMs": 2426,
+     "endMs": 2821
+    },
+    {
+     "text": "Painel.",
+     "startMs": 2879,
+     "endMs": 3503
+    },
+    {
+     "text": "Em",
+     "startMs": 3800,
+     "endMs": 3965
+    },
+    {
+     "text": "PUBLIC_URL,",
+     "startMs": 4058,
+     "endMs": 5672
+    },
+    {
+     "text": "coloque",
+     "startMs": 5799,
+     "endMs": 6217
+    },
+    {
+     "text": "o",
+     "startMs": 6241,
+     "endMs": 6264
+    },
+    {
+     "text": "seu",
+     "startMs": 6310,
+     "endMs": 6461
+    },
+    {
+     "text": "domínio.",
+     "startMs": 6508,
+     "endMs": 7127
+    },
+    {
+     "text": "Em",
+     "startMs": 7415,
+     "endMs": 7572
+    },
+    {
+     "text": "TUNNEL_COMMAND,",
+     "startMs": 7642,
+     "endMs": 8647
+    },
+    {
+     "text": "cole",
+     "startMs": 8803,
+     "endMs": 9222
+    },
+    {
+     "text": "o",
+     "startMs": 9303,
+     "endMs": 9396
+    },
+    {
+     "text": "comando",
+     "startMs": 9466,
+     "endMs": 9884
+    },
+    {
+     "text": "que",
+     "startMs": 9930,
+     "endMs": 10023
+    },
+    {
+     "text": "liga",
+     "startMs": 10081,
+     "endMs": 10267
+    },
+    {
+     "text": "o",
+     "startMs": 10290,
+     "endMs": 10313
+    },
+    {
+     "text": "túnel.",
+     "startMs": 10383,
+     "endMs": 10859
+    },
+    {
+     "text": "Ele",
+     "startMs": 11033,
+     "endMs": 11254
+    },
+    {
+     "text": "está",
+     "startMs": 11277,
+     "endMs": 11463
+    },
+    {
+     "text": "pronto",
+     "startMs": 11521,
+     "endMs": 11834
+    },
+    {
+     "text": "no",
+     "startMs": 11892,
+     "endMs": 11974
+    },
+    {
+     "text": "guia.",
+     "startMs": 12043,
+     "endMs": 12368
+    },
+    {
+     "text": "Clique",
+     "startMs": 12485,
+     "endMs": 12833
+    },
+    {
+     "text": "em",
+     "startMs": 12856,
+     "endMs": 12902
+    },
+    {
+     "text": "Salvar.",
+     "startMs": 12983,
+     "endMs": 13562
+    },
+    {
+     "text": "Depois,",
+     "startMs": 13879,
+     "endMs": 14541
+    },
+    {
+     "text": "na",
+     "startMs": 14692,
+     "endMs": 14854
+    },
+    {
+     "text": "aba",
+     "startMs": 14889,
+     "endMs": 15133
+    },
+    {
+     "text": "Acesso,",
+     "startMs": 15226,
+     "endMs": 15957
+    },
+    {
+     "text": "clique",
+     "startMs": 16085,
+     "endMs": 16538
+    },
+    {
+     "text": "em",
+     "startMs": 16630,
+     "endMs": 16793
+    },
+    {
+     "text": "Ligar",
+     "startMs": 16851,
+     "endMs": 17153
+    },
+    {
+     "text": "túnel,",
+     "startMs": 17211,
+     "endMs": 17672
+    },
+    {
+     "text": "e",
+     "startMs": 17783,
+     "endMs": 17956
+    },
+    {
+     "text": "em",
+     "startMs": 17990,
+     "endMs": 18083
+    },
+    {
+     "text": "Testar",
+     "startMs": 18141,
+     "endMs": 18455
+    },
+    {
+     "text": "endereço",
+     "startMs": 18478,
+     "endMs": 18942
+    },
+    {
+     "text": "público.",
+     "startMs": 19000,
+     "endMs": 19597
+    },
+    {
+     "text": "Quando",
+     "startMs": 19884,
+     "endMs": 20111
+    },
+    {
+     "text": "aparecer",
+     "startMs": 20135,
+     "endMs": 20553
+    },
+    {
+     "text": "internet",
+     "startMs": 20576,
+     "endMs": 21110
+    },
+    {
+     "text": "online",
+     "startMs": 21168,
+     "endMs": 21563
+    },
+    {
+     "text": "no",
+     "startMs": 21586,
+     "endMs": 21667
+    },
+    {
+     "text": "topo,",
+     "startMs": 21748,
+     "endMs": 22178
+    },
+    {
+     "text": "o",
+     "startMs": 22236,
+     "endMs": 22317
+    },
+    {
+     "text": "seu",
+     "startMs": 22387,
+     "endMs": 22515
+    },
+    {
+     "text": "modelo",
+     "startMs": 22561,
+     "endMs": 23014
+    },
+    {
+     "text": "já",
+     "startMs": 23060,
+     "endMs": 23153
+    },
+    {
+     "text": "funciona",
+     "startMs": 23223,
+     "endMs": 23641
+    },
+    {
+     "text": "de",
+     "startMs": 23687,
+     "endMs": 23757
+    },
+    {
+     "text": "qualquer",
+     "startMs": 23815,
+     "endMs": 24221
+    },
+    {
+     "text": "lugar",
+     "startMs": 24268,
+     "endMs": 24605
+    },
+    {
+     "text": "do",
+     "startMs": 24651,
+     "endMs": 24732
+    },
+    {
+     "text": "mundo.",
+     "startMs": 24790,
+     "endMs": 25649
+    }
+   ]
+  },
+  {
+   "id": "s16-dados",
+   "audio": "audio/s16-dados.mp3",
+   "durationMs": 19719,
+   "words": [
+    {
+     "text": "Agora,",
+     "startMs": 0,
+     "endMs": 511
+    },
+    {
+     "text": "os",
+     "startMs": 546,
+     "endMs": 673
+    },
+    {
+     "text": "dados",
+     "startMs": 731,
+     "endMs": 1010
+    },
+    {
+     "text": "que",
+     "startMs": 1080,
+     "endMs": 1161
+    },
+    {
+     "text": "todo",
+     "startMs": 1219,
+     "endMs": 1416
+    },
+    {
+     "text": "programa",
+     "startMs": 1474,
+     "endMs": 1823
+    },
+    {
+     "text": "vai",
+     "startMs": 1858,
+     "endMs": 1985
+    },
+    {
+     "text": "pedir.",
+     "startMs": 2032,
+     "endMs": 2357
+    },
+    {
+     "text": "São",
+     "startMs": 2392,
+     "endMs": 2577
+    },
+    {
+     "text": "quatro.",
+     "startMs": 2647,
+     "endMs": 3259
+    },
+    {
+     "text": "O",
+     "startMs": 3550,
+     "endMs": 3618
+    },
+    {
+     "text": "endereço,",
+     "startMs": 3700,
+     "endMs": 4327
+    },
+    {
+     "text": "chamado",
+     "startMs": 4443,
+     "endMs": 4907
+    },
+    {
+     "text": "Base URL,",
+     "startMs": 4988,
+     "endMs": 6118
+    },
+    {
+     "text": "que",
+     "startMs": 6252,
+     "endMs": 6352
+    },
+    {
+     "text": "termina",
+     "startMs": 6421,
+     "endMs": 6781
+    },
+    {
+     "text": "em",
+     "startMs": 6804,
+     "endMs": 6851
+    },
+    {
+     "text": "/v1.",
+     "startMs": 6897,
+     "endMs": 7762
+    },
+    {
+     "text": "A",
+     "startMs": 8056,
+     "endMs": 8134
+    },
+    {
+     "text": "chave,",
+     "startMs": 8250,
+     "endMs": 8820
+    },
+    {
+     "text": "que",
+     "startMs": 8992,
+     "endMs": 9152
+    },
+    {
+     "text": "é",
+     "startMs": 9222,
+     "endMs": 9245
+    },
+    {
+     "text": "a",
+     "startMs": 9327,
+     "endMs": 9350
+    },
+    {
+     "text": "sua",
+     "startMs": 9431,
+     "endMs": 9733
+    },
+    {
+     "text": "API key.",
+     "startMs": 9826,
+     "endMs": 10662
+    },
+    {
+     "text": "O",
+     "startMs": 10778,
+     "endMs": 10859
+    },
+    {
+     "text": "nome",
+     "startMs": 10975,
+     "endMs": 11173
+    },
+    {
+     "text": "do",
+     "startMs": 11207,
+     "endMs": 11277
+    },
+    {
+     "text": "modelo,",
+     "startMs": 11324,
+     "endMs": 11765
+    },
+    {
+     "text": "que",
+     "startMs": 11788,
+     "endMs": 11881
+    },
+    {
+     "text": "é",
+     "startMs": 11916,
+     "endMs": 11939
+    },
+    {
+     "text": "dolphin.",
+     "startMs": 12032,
+     "endMs": 12645
+    },
+    {
+     "text": "E",
+     "startMs": 12917,
+     "endMs": 13032
+    },
+    {
+     "text": "o",
+     "startMs": 13102,
+     "endMs": 13125
+    },
+    {
+     "text": "tamanho",
+     "startMs": 13171,
+     "endMs": 13520
+    },
+    {
+     "text": "do",
+     "startMs": 13555,
+     "endMs": 13624
+    },
+    {
+     "text": "contexto:",
+     "startMs": 13682,
+     "endMs": 14228
+    },
+    {
+     "text": "32 mil",
+     "startMs": 14263,
+     "endMs": 15110
+    },
+    {
+     "text": "tokens.",
+     "startMs": 15180,
+     "endMs": 15749
+    },
+    {
+     "text": "Tudo",
+     "startMs": 15900,
+     "endMs": 16213
+    },
+    {
+     "text": "isso",
+     "startMs": 16271,
+     "endMs": 16434
+    },
+    {
+     "text": "está",
+     "startMs": 16457,
+     "endMs": 16631
+    },
+    {
+     "text": "na",
+     "startMs": 16701,
+     "endMs": 16782
+    },
+    {
+     "text": "aba",
+     "startMs": 16840,
+     "endMs": 17096
+    },
+    {
+     "text": "Acesso,",
+     "startMs": 17119,
+     "endMs": 17595
+    },
+    {
+     "text": "pronto",
+     "startMs": 17630,
+     "endMs": 17932
+    },
+    {
+     "text": "para",
+     "startMs": 17978,
+     "endMs": 18141
+    },
+    {
+     "text": "copiar",
+     "startMs": 18199,
+     "endMs": 18570
+    },
+    {
+     "text": "com",
+     "startMs": 18617,
+     "endMs": 18791
+    },
+    {
+     "text": "um",
+     "startMs": 18814,
+     "endMs": 18860
+    },
+    {
+     "text": "clique.",
+     "startMs": 18930,
+     "endMs": 19719
+    }
+   ]
+  },
+  {
+   "id": "s17-extensao",
+   "audio": "audio/s17-extensao.mp3",
+   "durationMs": 23194,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 418
+    },
+    {
+     "text": "sete:",
+     "startMs": 488,
+     "endMs": 1001
+    },
+    {
+     "text": "conversar",
+     "startMs": 1149,
+     "endMs": 1655
+    },
+    {
+     "text": "com",
+     "startMs": 1701,
+     "endMs": 1818
+    },
+    {
+     "text": "o",
+     "startMs": 1841,
+     "endMs": 1864
+    },
+    {
+     "text": "seu",
+     "startMs": 1910,
+     "endMs": 2061
+    },
+    {
+     "text": "modelo",
+     "startMs": 2096,
+     "endMs": 2561
+    },
+    {
+     "text": "dentro",
+     "startMs": 2630,
+     "endMs": 2921
+    },
+    {
+     "text": "do",
+     "startMs": 2990,
+     "endMs": 3083
+    },
+    {
+     "text": "Cursor,",
+     "startMs": 3164,
+     "endMs": 3759
+    },
+    {
+     "text": "ou",
+     "startMs": 3942,
+     "endMs": 4089
+    },
+    {
+     "text": "do",
+     "startMs": 4147,
+     "endMs": 4240
+    },
+    {
+     "text": "VS Code.",
+     "startMs": 4321,
+     "endMs": 5529
+    },
+    {
+     "text": "O",
+     "startMs": 5773,
+     "endMs": 5842
+    },
+    {
+     "text": "projeto",
+     "startMs": 5958,
+     "endMs": 6388
+    },
+    {
+     "text": "já",
+     "startMs": 6434,
+     "endMs": 6516
+    },
+    {
+     "text": "traz",
+     "startMs": 6574,
+     "endMs": 6806
+    },
+    {
+     "text": "uma",
+     "startMs": 6864,
+     "endMs": 6980
+    },
+    {
+     "text": "extensão",
+     "startMs": 7015,
+     "endMs": 7549
+    },
+    {
+     "text": "pronta:",
+     "startMs": 7595,
+     "endMs": 8196
+    },
+    {
+     "text": "a",
+     "startMs": 8341,
+     "endMs": 8421
+    },
+    {
+     "text": "Dolphin",
+     "startMs": 8503,
+     "endMs": 8909
+    },
+    {
+     "text": "Chat.",
+     "startMs": 8967,
+     "endMs": 9394
+    },
+    {
+     "text": "No",
+     "startMs": 9702,
+     "endMs": 9829
+    },
+    {
+     "text": "editor,",
+     "startMs": 9899,
+     "endMs": 10433
+    },
+    {
+     "text": "aperte",
+     "startMs": 10549,
+     "endMs": 11014
+    },
+    {
+     "text": "Ctrl,",
+     "startMs": 11072,
+     "endMs": 11641
+    },
+    {
+     "text": "Shift",
+     "startMs": 11815,
+     "endMs": 12256
+    },
+    {
+     "text": "e",
+     "startMs": 12291,
+     "endMs": 12535
+    },
+    {
+     "text": "P.",
+     "startMs": 12616,
+     "endMs": 12976
+    },
+    {
+     "text": "Digite",
+     "startMs": 13057,
+     "endMs": 13603
+    },
+    {
+     "text": "Install",
+     "startMs": 13672,
+     "endMs": 14113
+    },
+    {
+     "text": "from",
+     "startMs": 14194,
+     "endMs": 14380
+    },
+    {
+     "text": "VSIX,",
+     "startMs": 14473,
+     "endMs": 16290
+    },
+    {
+     "text": "e",
+     "startMs": 16450,
+     "endMs": 16578
+    },
+    {
+     "text": "escolha",
+     "startMs": 16602,
+     "endMs": 16996
+    },
+    {
+     "text": "o",
+     "startMs": 17020,
+     "endMs": 17043
+    },
+    {
+     "text": "arquivo",
+     "startMs": 17113,
+     "endMs": 17484
+    },
+    {
+     "text": "da",
+     "startMs": 17542,
+     "endMs": 17600
+    },
+    {
+     "text": "extensão,",
+     "startMs": 17647,
+     "endMs": 18227
+    },
+    {
+     "text": "que",
+     "startMs": 18262,
+     "endMs": 18355
+    },
+    {
+     "text": "está",
+     "startMs": 18378,
+     "endMs": 18564
+    },
+    {
+     "text": "na",
+     "startMs": 18622,
+     "endMs": 18691
+    },
+    {
+     "text": "pasta",
+     "startMs": 18750,
+     "endMs": 19086
+    },
+    {
+     "text": "dolphin-chat",
+     "startMs": 19144,
+     "endMs": 20015
+    },
+    {
+     "text": "do",
+     "startMs": 20050,
+     "endMs": 20120
+    },
+    {
+     "text": "projeto.",
+     "startMs": 20178,
+     "endMs": 20755
+    },
+    {
+     "text": "Depois,",
+     "startMs": 21083,
+     "endMs": 21673
+    },
+    {
+     "text": "recarregue",
+     "startMs": 21789,
+     "endMs": 22323
+    },
+    {
+     "text": "a",
+     "startMs": 22346,
+     "endMs": 22370
+    },
+    {
+     "text": "janela.",
+     "startMs": 22416,
+     "endMs": 23194
+    }
+   ]
+  },
+  {
+   "id": "s18-configurar",
+   "audio": "audio/s18-configurar.mp3",
+   "durationMs": 22072,
+   "words": [
+    {
+     "text": "Para",
+     "startMs": 0,
+     "endMs": 232
+    },
+    {
+     "text": "configurar,",
+     "startMs": 290,
+     "endMs": 987
+    },
+    {
+     "text": "aperte",
+     "startMs": 1091,
+     "endMs": 1521
+    },
+    {
+     "text": "Ctrl,",
+     "startMs": 1556,
+     "endMs": 2171
+    },
+    {
+     "text": "Shift",
+     "startMs": 2334,
+     "endMs": 2728
+    },
+    {
+     "text": "e",
+     "startMs": 2763,
+     "endMs": 2961
+    },
+    {
+     "text": "P",
+     "startMs": 3019,
+     "endMs": 3088
+    },
+    {
+     "text": "de",
+     "startMs": 3366,
+     "endMs": 3494
+    },
+    {
+     "text": "novo,",
+     "startMs": 3552,
+     "endMs": 4028
+    },
+    {
+     "text": "e",
+     "startMs": 4063,
+     "endMs": 4225
+    },
+    {
+     "text": "escolha:",
+     "startMs": 4272,
+     "endMs": 4828
+    },
+    {
+     "text": "Dolphin,",
+     "startMs": 5036,
+     "endMs": 5712
+    },
+    {
+     "text": "Configurar",
+     "startMs": 5851,
+     "endMs": 6494
+    },
+    {
+     "text": "chave",
+     "startMs": 6552,
+     "endMs": 6935
+    },
+    {
+     "text": "da",
+     "startMs": 6993,
+     "endMs": 7121
+    },
+    {
+     "text": "API.",
+     "startMs": 7144,
+     "endMs": 7649
+    },
+    {
+     "text": "Cole",
+     "startMs": 7922,
+     "endMs": 8342
+    },
+    {
+     "text": "a",
+     "startMs": 8423,
+     "endMs": 8498
+    },
+    {
+     "text": "sua",
+     "startMs": 8579,
+     "endMs": 8765
+    },
+    {
+     "text": "chave.",
+     "startMs": 8800,
+     "endMs": 9264
+    },
+    {
+     "text": "Depois,",
+     "startMs": 9519,
+     "endMs": 10146
+    },
+    {
+     "text": "nas",
+     "startMs": 10251,
+     "endMs": 10425
+    },
+    {
+     "text": "configurações,",
+     "startMs": 10495,
+     "endMs": 11459
+    },
+    {
+     "text": "procure",
+     "startMs": 11592,
+     "endMs": 11977
+    },
+    {
+     "text": "dolphin.baseUrl,",
+     "startMs": 12035,
+     "endMs": 14113
+    },
+    {
+     "text": "e",
+     "startMs": 14195,
+     "endMs": 14311
+    },
+    {
+     "text": "coloque",
+     "startMs": 14380,
+     "endMs": 14694
+    },
+    {
+     "text": "o",
+     "startMs": 14717,
+     "endMs": 14740
+    },
+    {
+     "text": "seu",
+     "startMs": 14798,
+     "endMs": 14961
+    },
+    {
+     "text": "endereço.",
+     "startMs": 14984,
+     "endMs": 15565
+    },
+    {
+     "text": "Pronto:",
+     "startMs": 15762,
+     "endMs": 16309
+    },
+    {
+     "text": "clique",
+     "startMs": 16448,
+     "endMs": 16899
+    },
+    {
+     "text": "no",
+     "startMs": 16969,
+     "endMs": 17083
+    },
+    {
+     "text": "botão",
+     "startMs": 17153,
+     "endMs": 17478
+    },
+    {
+     "text": "Dolphin,",
+     "startMs": 17536,
+     "endMs": 18024
+    },
+    {
+     "text": "no",
+     "startMs": 18152,
+     "endMs": 18279
+    },
+    {
+     "text": "canto",
+     "startMs": 18337,
+     "endMs": 18581
+    },
+    {
+     "text": "inferior",
+     "startMs": 18604,
+     "endMs": 19069
+    },
+    {
+     "text": "esquerdo,",
+     "startMs": 19115,
+     "endMs": 19805
+    },
+    {
+     "text": "e",
+     "startMs": 19965,
+     "endMs": 20063
+    },
+    {
+     "text": "o",
+     "startMs": 20121,
+     "endMs": 20179
+    },
+    {
+     "text": "chat",
+     "startMs": 20226,
+     "endMs": 20690
+    },
+    {
+     "text": "abre",
+     "startMs": 20760,
+     "endMs": 20981
+    },
+    {
+     "text": "no",
+     "startMs": 21027,
+     "endMs": 21085
+    },
+    {
+     "text": "meio",
+     "startMs": 21143,
+     "endMs": 21340
+    },
+    {
+     "text": "da",
+     "startMs": 21375,
+     "endMs": 21468
+    },
+    {
+     "text": "tela.",
+     "startMs": 21526,
+     "endMs": 22072
+    }
+   ]
+  },
+  {
+   "id": "s19-usar-chat",
+   "audio": "audio/s19-usar-chat.mp3",
+   "durationMs": 21783,
+   "words": [
+    {
+     "text": "O",
+     "startMs": 0,
+     "endMs": 139
+    },
+    {
+     "text": "chat",
+     "startMs": 209,
+     "endMs": 406
+    },
+    {
+     "text": "tem",
+     "startMs": 522,
+     "endMs": 639
+    },
+    {
+     "text": "dois",
+     "startMs": 685,
+     "endMs": 871
+    },
+    {
+     "text": "modos.",
+     "startMs": 940,
+     "endMs": 1265
+    },
+    {
+     "text": "No",
+     "startMs": 1382,
+     "endMs": 1463
+    },
+    {
+     "text": "modo",
+     "startMs": 1521,
+     "endMs": 1788
+    },
+    {
+     "text": "Chat,",
+     "startMs": 1846,
+     "endMs": 2159
+    },
+    {
+     "text": "você",
+     "startMs": 2276,
+     "endMs": 2473
+    },
+    {
+     "text": "só",
+     "startMs": 2531,
+     "endMs": 2647
+    },
+    {
+     "text": "conversa,",
+     "startMs": 2705,
+     "endMs": 3158
+    },
+    {
+     "text": "e",
+     "startMs": 3181,
+     "endMs": 3228
+    },
+    {
+     "text": "os",
+     "startMs": 3251,
+     "endMs": 3355
+    },
+    {
+     "text": "códigos",
+     "startMs": 3413,
+     "endMs": 3773
+    },
+    {
+     "text": "vêm",
+     "startMs": 3831,
+     "endMs": 3959
+    },
+    {
+     "text": "com",
+     "startMs": 4005,
+     "endMs": 4110
+    },
+    {
+     "text": "botões",
+     "startMs": 4156,
+     "endMs": 4528
+    },
+    {
+     "text": "para",
+     "startMs": 4586,
+     "endMs": 4737
+    },
+    {
+     "text": "copiar,",
+     "startMs": 4783,
+     "endMs": 5341
+    },
+    {
+     "text": "inserir,",
+     "startMs": 5387,
+     "endMs": 6049
+    },
+    {
+     "text": "ou",
+     "startMs": 6283,
+     "endMs": 6434
+    },
+    {
+     "text": "aplicar",
+     "startMs": 6503,
+     "endMs": 6898
+    },
+    {
+     "text": "direto",
+     "startMs": 6933,
+     "endMs": 7293
+    },
+    {
+     "text": "no",
+     "startMs": 7339,
+     "endMs": 7397
+    },
+    {
+     "text": "arquivo.",
+     "startMs": 7420,
+     "endMs": 7916
+    },
+    {
+     "text": "No",
+     "startMs": 8217,
+     "endMs": 8331
+    },
+    {
+     "text": "modo",
+     "startMs": 8389,
+     "endMs": 8633
+    },
+    {
+     "text": "Agente,",
+     "startMs": 8667,
+     "endMs": 9155
+    },
+    {
+     "text": "ele",
+     "startMs": 9225,
+     "endMs": 9434
+    },
+    {
+     "text": "lê",
+     "startMs": 9503,
+     "endMs": 9701
+    },
+    {
+     "text": "o",
+     "startMs": 9782,
+     "endMs": 9898
+    },
+    {
+     "text": "seu",
+     "startMs": 9968,
+     "endMs": 10096
+    },
+    {
+     "text": "projeto,",
+     "startMs": 10142,
+     "endMs": 10716
+    },
+    {
+     "text": "propõe",
+     "startMs": 10866,
+     "endMs": 11271
+    },
+    {
+     "text": "mudanças",
+     "startMs": 11294,
+     "endMs": 11874
+    },
+    {
+     "text": "e",
+     "startMs": 11985,
+     "endMs": 12097
+    },
+    {
+     "text": "roda",
+     "startMs": 12155,
+     "endMs": 12387
+    },
+    {
+     "text": "comandos.",
+     "startMs": 12433,
+     "endMs": 13083
+    },
+    {
+     "text": "Mas",
+     "startMs": 13327,
+     "endMs": 13501
+    },
+    {
+     "text": "atenção:",
+     "startMs": 13559,
+     "endMs": 14181
+    },
+    {
+     "text": "ele",
+     "startMs": 14320,
+     "endMs": 14538
+    },
+    {
+     "text": "sempre",
+     "startMs": 14596,
+     "endMs": 14898
+    },
+    {
+     "text": "pede",
+     "startMs": 14956,
+     "endMs": 15188
+    },
+    {
+     "text": "a",
+     "startMs": 15211,
+     "endMs": 15234
+    },
+    {
+     "text": "sua",
+     "startMs": 15281,
+     "endMs": 15420
+    },
+    {
+     "text": "aprovação",
+     "startMs": 15443,
+     "endMs": 16128
+    },
+    {
+     "text": "antes",
+     "startMs": 16175,
+     "endMs": 16407
+    },
+    {
+     "text": "de",
+     "startMs": 16430,
+     "endMs": 16488
+    },
+    {
+     "text": "mudar",
+     "startMs": 16546,
+     "endMs": 16848
+    },
+    {
+     "text": "qualquer",
+     "startMs": 16883,
+     "endMs": 17220
+    },
+    {
+     "text": "coisa.",
+     "startMs": 17289,
+     "endMs": 17755
+    },
+    {
+     "text": "Você",
+     "startMs": 18030,
+     "endMs": 18253
+    },
+    {
+     "text": "vê",
+     "startMs": 18311,
+     "endMs": 18427
+    },
+    {
+     "text": "a",
+     "startMs": 18450,
+     "endMs": 18473
+    },
+    {
+     "text": "diferença,",
+     "startMs": 18520,
+     "endMs": 19089
+    },
+    {
+     "text": "e",
+     "startMs": 19147,
+     "endMs": 19240
+    },
+    {
+     "text": "clica",
+     "startMs": 19286,
+     "endMs": 19588
+    },
+    {
+     "text": "em",
+     "startMs": 19611,
+     "endMs": 19669
+    },
+    {
+     "text": "Aprovar,",
+     "startMs": 19762,
+     "endMs": 20447
+    },
+    {
+     "text": "ou",
+     "startMs": 20528,
+     "endMs": 20679
+    },
+    {
+     "text": "Recusar.",
+     "startMs": 20737,
+     "endMs": 21782
+    }
+   ]
+  },
+  {
+   "id": "s20-outros",
+   "audio": "audio/s20-outros.mp3",
+   "durationMs": 22258,
+   "words": [
+    {
+     "text": "Prefere",
+     "startMs": 0,
+     "endMs": 511
+    },
+    {
+     "text": "outra",
+     "startMs": 534,
+     "endMs": 731
+    },
+    {
+     "text": "extensão?",
+     "startMs": 755,
+     "endMs": 1335
+    },
+    {
+     "text": "O",
+     "startMs": 1451,
+     "endMs": 1567
+    },
+    {
+     "text": "Cline",
+     "startMs": 1637,
+     "endMs": 1997
+    },
+    {
+     "text": "e",
+     "startMs": 2032,
+     "endMs": 2183
+    },
+    {
+     "text": "o",
+     "startMs": 2229,
+     "endMs": 2276
+    },
+    {
+     "text": "Continue",
+     "startMs": 2322,
+     "endMs": 2936
+    },
+    {
+     "text": "também",
+     "startMs": 3008,
+     "endMs": 3325
+    },
+    {
+     "text": "funcionam.",
+     "startMs": 3371,
+     "endMs": 4010
+    },
+    {
+     "text": "No",
+     "startMs": 4126,
+     "endMs": 4277
+    },
+    {
+     "text": "Cline,",
+     "startMs": 4323,
+     "endMs": 4706
+    },
+    {
+     "text": "escolha",
+     "startMs": 4753,
+     "endMs": 5507
+    },
+    {
+     "text": "o",
+     "startMs": 5589,
+     "endMs": 5670
+    },
+    {
+     "text": "provedor",
+     "startMs": 5728,
+     "endMs": 6366
+    },
+    {
+     "text": "OpenAI",
+     "startMs": 6484,
+     "endMs": 7543
+    },
+    {
+     "text": "Compatible,",
+     "startMs": 7601,
+     "endMs": 8421
+    },
+    {
+     "text": "e",
+     "startMs": 8555,
+     "endMs": 8669
+    },
+    {
+     "text": "preencha",
+     "startMs": 8738,
+     "endMs": 9191
+    },
+    {
+     "text": "o",
+     "startMs": 9214,
+     "endMs": 9261
+    },
+    {
+     "text": "endereço,",
+     "startMs": 9307,
+     "endMs": 9945
+    },
+    {
+     "text": "a",
+     "startMs": 10117,
+     "endMs": 10209
+    },
+    {
+     "text": "chave,",
+     "startMs": 10290,
+     "endMs": 10891
+    },
+    {
+     "text": "e",
+     "startMs": 11002,
+     "endMs": 11128
+    },
+    {
+     "text": "o",
+     "startMs": 11174,
+     "endMs": 11209
+    },
+    {
+     "text": "modelo",
+     "startMs": 11256,
+     "endMs": 11685
+    },
+    {
+     "text": "dolphin.",
+     "startMs": 11732,
+     "endMs": 12289
+    },
+    {
+     "text": "E",
+     "startMs": 12463,
+     "endMs": 12579
+    },
+    {
+     "text": "qualquer",
+     "startMs": 12661,
+     "endMs": 13032
+    },
+    {
+     "text": "programa",
+     "startMs": 13090,
+     "endMs": 13543
+    },
+    {
+     "text": "que",
+     "startMs": 13589,
+     "endMs": 13694
+    },
+    {
+     "text": "conversa",
+     "startMs": 13752,
+     "endMs": 14240
+    },
+    {
+     "text": "com",
+     "startMs": 14286,
+     "endMs": 14425
+    },
+    {
+     "text": "o",
+     "startMs": 14449,
+     "endMs": 14483
+    },
+    {
+     "text": "ChatGPT",
+     "startMs": 14518,
+     "endMs": 15366
+    },
+    {
+     "text": "conversa",
+     "startMs": 15655,
+     "endMs": 16129
+    },
+    {
+     "text": "com",
+     "startMs": 16163,
+     "endMs": 16314
+    },
+    {
+     "text": "o",
+     "startMs": 16338,
+     "endMs": 16361
+    },
+    {
+     "text": "seu",
+     "startMs": 16430,
+     "endMs": 16651
+    },
+    {
+     "text": "modelo:",
+     "startMs": 16697,
+     "endMs": 17359
+    },
+    {
+     "text": "basta",
+     "startMs": 17567,
+     "endMs": 17904
+    },
+    {
+     "text": "trocar",
+     "startMs": 17939,
+     "endMs": 18276
+    },
+    {
+     "text": "o",
+     "startMs": 18299,
+     "endMs": 18322
+    },
+    {
+     "text": "endereço",
+     "startMs": 18345,
+     "endMs": 18833
+    },
+    {
+     "text": "e",
+     "startMs": 18868,
+     "endMs": 18891
+    },
+    {
+     "text": "a",
+     "startMs": 18949,
+     "endMs": 18996
+    },
+    {
+     "text": "chave.",
+     "startMs": 19065,
+     "endMs": 19576
+    },
+    {
+     "text": "Os",
+     "startMs": 19750,
+     "endMs": 19936
+    },
+    {
+     "text": "exemplos",
+     "startMs": 20006,
+     "endMs": 20435
+    },
+    {
+     "text": "de",
+     "startMs": 20458,
+     "endMs": 20528
+    },
+    {
+     "text": "código",
+     "startMs": 20586,
+     "endMs": 21004
+    },
+    {
+     "text": "estão",
+     "startMs": 21027,
+     "endMs": 21294
+    },
+    {
+     "text": "no",
+     "startMs": 21341,
+     "endMs": 21434
+    },
+    {
+     "text": "guia.",
+     "startMs": 21492,
+     "endMs": 22258
+    }
+   ]
+  },
+  {
+   "id": "s21-windows",
+   "audio": "audio/s21-windows.mp3",
+   "durationMs": 26024,
+   "words": [
+    {
+     "text": "Passo",
+     "startMs": 0,
+     "endMs": 430
+    },
+    {
+     "text": "oito:",
+     "startMs": 453,
+     "endMs": 871
+    },
+    {
+     "text": "ligar",
+     "startMs": 1076,
+     "endMs": 1378
+    },
+    {
+     "text": "junto",
+     "startMs": 1448,
+     "endMs": 1761
+    },
+    {
+     "text": "com",
+     "startMs": 1808,
+     "endMs": 1959
+    },
+    {
+     "text": "o",
+     "startMs": 1993,
+     "endMs": 2017
+    },
+    {
+     "text": "Windows.",
+     "startMs": 2063,
+     "endMs": 2597
+    },
+    {
+     "text": "No",
+     "startMs": 2713,
+     "endMs": 2864
+    },
+    {
+     "text": "painel,",
+     "startMs": 2922,
+     "endMs": 3433
+    },
+    {
+     "text": "deixe",
+     "startMs": 3549,
+     "endMs": 3874
+    },
+    {
+     "text": "AUTO_START_WORKER",
+     "startMs": 3897,
+     "endMs": 4907
+    },
+    {
+     "text": "como",
+     "startMs": 4954,
+     "endMs": 5174
+    },
+    {
+     "text": "verdadeiro,",
+     "startMs": 5221,
+     "endMs": 5883
+    },
+    {
+     "text": "e",
+     "startMs": 5929,
+     "endMs": 6045
+    },
+    {
+     "text": "salve.",
+     "startMs": 6115,
+     "endMs": 6661
+    },
+    {
+     "text": "Depois,",
+     "startMs": 6939,
+     "endMs": 7531
+    },
+    {
+     "text": "aperte",
+     "startMs": 7613,
+     "endMs": 8077
+    },
+    {
+     "text": "Windows",
+     "startMs": 8147,
+     "endMs": 8599
+    },
+    {
+     "text": "e",
+     "startMs": 8716,
+     "endMs": 8808
+    },
+    {
+     "text": "R,",
+     "startMs": 8832,
+     "endMs": 9232
+    },
+    {
+     "text": "digite",
+     "startMs": 9428,
+     "endMs": 9869
+    },
+    {
+     "text": "shell:startup,",
+     "startMs": 9916,
+     "endMs": 11733
+    },
+    {
+     "text": "e",
+     "startMs": 11883,
+     "endMs": 11985
+    },
+    {
+     "text": "aperte",
+     "startMs": 12043,
+     "endMs": 12519
+    },
+    {
+     "text": "Enter.",
+     "startMs": 12601,
+     "endMs": 13042
+    },
+    {
+     "text": "Crie",
+     "startMs": 13251,
+     "endMs": 13599
+    },
+    {
+     "text": "um",
+     "startMs": 13692,
+     "endMs": 13808
+    },
+    {
+     "text": "atalho",
+     "startMs": 13889,
+     "endMs": 14261
+    },
+    {
+     "text": "do",
+     "startMs": 14307,
+     "endMs": 14388
+    },
+    {
+     "text": "start.bat,",
+     "startMs": 14505,
+     "endMs": 15817
+    },
+    {
+     "text": "e",
+     "startMs": 15898,
+     "endMs": 16049
+    },
+    {
+     "text": "arraste",
+     "startMs": 16118,
+     "endMs": 16536
+    },
+    {
+     "text": "para",
+     "startMs": 16594,
+     "endMs": 16769
+    },
+    {
+     "text": "essa",
+     "startMs": 16792,
+     "endMs": 16989
+    },
+    {
+     "text": "pasta.",
+     "startMs": 17047,
+     "endMs": 17581
+    },
+    {
+     "text": "Por",
+     "startMs": 17825,
+     "endMs": 18057
+    },
+    {
+     "text": "último,",
+     "startMs": 18127,
+     "endMs": 18440
+    },
+    {
+     "text": "nas",
+     "startMs": 18464,
+     "endMs": 18580
+    },
+    {
+     "text": "configurações",
+     "startMs": 18649,
+     "endMs": 19416
+    },
+    {
+     "text": "de",
+     "startMs": 19439,
+     "endMs": 19497
+    },
+    {
+     "text": "energia,",
+     "startMs": 19520,
+     "endMs": 20159
+    },
+    {
+     "text": "deixe",
+     "startMs": 20286,
+     "endMs": 20565
+    },
+    {
+     "text": "o",
+     "startMs": 20588,
+     "endMs": 20611
+    },
+    {
+     "text": "computador",
+     "startMs": 20658,
+     "endMs": 21204
+    },
+    {
+     "text": "nunca",
+     "startMs": 21262,
+     "endMs": 21529
+    },
+    {
+     "text": "suspender.",
+     "startMs": 21575,
+     "endMs": 22223
+    },
+    {
+     "text": "Assim,",
+     "startMs": 22526,
+     "endMs": 23089
+    },
+    {
+     "text": "ao",
+     "startMs": 23158,
+     "endMs": 23298
+    },
+    {
+     "text": "ligar",
+     "startMs": 23344,
+     "endMs": 23635
+    },
+    {
+     "text": "o",
+     "startMs": 23681,
+     "endMs": 23704
+    },
+    {
+     "text": "computador,",
+     "startMs": 23751,
+     "endMs": 24481
+    },
+    {
+     "text": "tudo",
+     "startMs": 24619,
+     "endMs": 24910
+    },
+    {
+     "text": "sobe",
+     "startMs": 24968,
+     "endMs": 25258
+    },
+    {
+     "text": "sozinho.",
+     "startMs": 25293,
+     "endMs": 26024
+    }
+   ]
+  },
+  {
+   "id": "s22-trocar-modelo",
+   "audio": "audio/s22-trocar-modelo.mp3",
+   "durationMs": 17797,
+   "words": [
+    {
+     "text": "Quer",
+     "startMs": 0,
+     "endMs": 197
+    },
+    {
+     "text": "trocar",
+     "startMs": 232,
+     "endMs": 534
+    },
+    {
+     "text": "de",
+     "startMs": 569,
+     "endMs": 639
+    },
+    {
+     "text": "modelo?",
+     "startMs": 685,
+     "endMs": 1277
+    },
+    {
+     "text": "Coloque",
+     "startMs": 1486,
+     "endMs": 1869
+    },
+    {
+     "text": "o",
+     "startMs": 1892,
+     "endMs": 1916
+    },
+    {
+     "text": "novo",
+     "startMs": 1962,
+     "endMs": 2241
+    },
+    {
+     "text": "arquivo",
+     "startMs": 2276,
+     "endMs": 2752
+    },
+    {
+     "text": ".gguf",
+     "startMs": 2821,
+     "endMs": 4447
+    },
+    {
+     "text": "na",
+     "startMs": 4549,
+     "endMs": 4697
+    },
+    {
+     "text": "pasta",
+     "startMs": 4767,
+     "endMs": 5127
+    },
+    {
+     "text": "models.",
+     "startMs": 5185,
+     "endMs": 5788
+    },
+    {
+     "text": "No",
+     "startMs": 6032,
+     "endMs": 6160
+    },
+    {
+     "text": "painel,",
+     "startMs": 6218,
+     "endMs": 6787
+    },
+    {
+     "text": "na",
+     "startMs": 6903,
+     "endMs": 7077
+    },
+    {
+     "text": "aba",
+     "startMs": 7124,
+     "endMs": 7333
+    },
+    {
+     "text": "Modelo,",
+     "startMs": 7391,
+     "endMs": 8047
+    },
+    {
+     "text": "selecione",
+     "startMs": 8241,
+     "endMs": 8799
+    },
+    {
+     "text": "o",
+     "startMs": 8822,
+     "endMs": 8845
+    },
+    {
+     "text": "arquivo,",
+     "startMs": 8915,
+     "endMs": 9500
+    },
+    {
+     "text": "clique",
+     "startMs": 9656,
+     "endMs": 10054
+    },
+    {
+     "text": "em",
+     "startMs": 10077,
+     "endMs": 10147
+    },
+    {
+     "text": "Tornar",
+     "startMs": 10228,
+     "endMs": 10586
+    },
+    {
+     "text": "padrão,",
+     "startMs": 10639,
+     "endMs": 11228
+    },
+    {
+     "text": "depois",
+     "startMs": 11402,
+     "endMs": 11750
+    },
+    {
+     "text": "em",
+     "startMs": 11797,
+     "endMs": 11855
+    },
+    {
+     "text": "Parar,",
+     "startMs": 11913,
+     "endMs": 12445
+    },
+    {
+     "text": "e",
+     "startMs": 12583,
+     "endMs": 12747
+    },
+    {
+     "text": "em",
+     "startMs": 12793,
+     "endMs": 12886
+    },
+    {
+     "text": "Iniciar.",
+     "startMs": 12921,
+     "endMs": 13618
+    },
+    {
+     "text": "Os",
+     "startMs": 13827,
+     "endMs": 14013
+    },
+    {
+     "text": "seus",
+     "startMs": 14036,
+     "endMs": 14222
+    },
+    {
+     "text": "programas",
+     "startMs": 14280,
+     "endMs": 14721
+    },
+    {
+     "text": "continuam",
+     "startMs": 14791,
+     "endMs": 15302
+    },
+    {
+     "text": "funcionando,",
+     "startMs": 15383,
+     "endMs": 16254
+    },
+    {
+     "text": "sem",
+     "startMs": 16428,
+     "endMs": 16637
+    },
+    {
+     "text": "mudar",
+     "startMs": 16660,
+     "endMs": 16927
+    },
+    {
+     "text": "nada.",
+     "startMs": 16973,
+     "endMs": 17797
+    }
+   ]
+  },
+  {
+   "id": "s23-seguranca",
+   "audio": "audio/s23-seguranca.mp3",
+   "durationMs": 24966,
+   "words": [
+    {
+     "text": "Três",
+     "startMs": 0,
+     "endMs": 337
+    },
+    {
+     "text": "cuidados",
+     "startMs": 395,
+     "endMs": 859
+    },
+    {
+     "text": "de",
+     "startMs": 882,
+     "endMs": 964
+    },
+    {
+     "text": "segurança.",
+     "startMs": 1022,
+     "endMs": 1718
+    },
+    {
+     "text": "Um:",
+     "startMs": 1788,
+     "endMs": 2149
+    },
+    {
+     "text": "nunca",
+     "startMs": 2328,
+     "endMs": 2677
+    },
+    {
+     "text": "compartilhe",
+     "startMs": 2723,
+     "endMs": 3280
+    },
+    {
+     "text": "a",
+     "startMs": 3339,
+     "endMs": 3408
+    },
+    {
+     "text": "sua",
+     "startMs": 3489,
+     "endMs": 3756
+    },
+    {
+     "text": "chave.",
+     "startMs": 3815,
+     "endMs": 4360
+    },
+    {
+     "text": "Se",
+     "startMs": 4639,
+     "endMs": 4801
+    },
+    {
+     "text": "ela",
+     "startMs": 4836,
+     "endMs": 4976
+    },
+    {
+     "text": "vazar,",
+     "startMs": 5034,
+     "endMs": 5533
+    },
+    {
+     "text": "troque",
+     "startMs": 5684,
+     "endMs": 6020
+    },
+    {
+     "text": "na",
+     "startMs": 6067,
+     "endMs": 6183
+    },
+    {
+     "text": "aba",
+     "startMs": 6206,
+     "endMs": 6427
+    },
+    {
+     "text": "Configuração,",
+     "startMs": 6485,
+     "endMs": 7478
+    },
+    {
+     "text": "e",
+     "startMs": 7596,
+     "endMs": 7765
+    },
+    {
+     "text": "reinicie",
+     "startMs": 7823,
+     "endMs": 8241
+    },
+    {
+     "text": "o",
+     "startMs": 8299,
+     "endMs": 8334
+    },
+    {
+     "text": "worker.",
+     "startMs": 8404,
+     "endMs": 8984
+    },
+    {
+     "text": "Dois:",
+     "startMs": 9193,
+     "endMs": 9679
+    },
+    {
+     "text": "pela",
+     "startMs": 9818,
+     "endMs": 10039
+    },
+    {
+     "text": "internet,",
+     "startMs": 10062,
+     "endMs": 10700
+    },
+    {
+     "text": "só",
+     "startMs": 10875,
+     "endMs": 11165
+    },
+    {
+     "text": "a",
+     "startMs": 11188,
+     "endMs": 11211
+    },
+    {
+     "text": "conversa",
+     "startMs": 11258,
+     "endMs": 11711
+    },
+    {
+     "text": "com",
+     "startMs": 11757,
+     "endMs": 11873
+    },
+    {
+     "text": "o",
+     "startMs": 11896,
+     "endMs": 11920
+    },
+    {
+     "text": "modelo",
+     "startMs": 11954,
+     "endMs": 12384
+    },
+    {
+     "text": "fica",
+     "startMs": 12442,
+     "endMs": 12663
+    },
+    {
+     "text": "liberada.",
+     "startMs": 12697,
+     "endMs": 13348
+    },
+    {
+     "text": "As",
+     "startMs": 13464,
+     "endMs": 13634
+    },
+    {
+     "text": "funções",
+     "startMs": 13694,
+     "endMs": 14059
+    },
+    {
+     "text": "que",
+     "startMs": 14117,
+     "endMs": 14210
+    },
+    {
+     "text": "mexem",
+     "startMs": 14268,
+     "endMs": 14605
+    },
+    {
+     "text": "no",
+     "startMs": 14628,
+     "endMs": 14710
+    },
+    {
+     "text": "seu",
+     "startMs": 14756,
+     "endMs": 14907
+    },
+    {
+     "text": "computador",
+     "startMs": 14953,
+     "endMs": 15627
+    },
+    {
+     "text": "ficam",
+     "startMs": 15787,
+     "endMs": 16078
+    },
+    {
+     "text": "bloqueadas.",
+     "startMs": 16124,
+     "endMs": 16937
+    },
+    {
+     "text": "Três:",
+     "startMs": 17212,
+     "endMs": 17809
+    },
+    {
+     "text": "se",
+     "startMs": 17988,
+     "endMs": 18104
+    },
+    {
+     "text": "for",
+     "startMs": 18174,
+     "endMs": 18313
+    },
+    {
+     "text": "publicar",
+     "startMs": 18359,
+     "endMs": 18870
+    },
+    {
+     "text": "o",
+     "startMs": 18917,
+     "endMs": 18940
+    },
+    {
+     "text": "projeto,",
+     "startMs": 18986,
+     "endMs": 19696
+    },
+    {
+     "text": "nunca",
+     "startMs": 19875,
+     "endMs": 20281
+    },
+    {
+     "text": "envie",
+     "startMs": 20305,
+     "endMs": 20759
+    },
+    {
+     "text": "o",
+     "startMs": 20832,
+     "endMs": 20920
+    },
+    {
+     "text": "arquivo",
+     "startMs": 20989,
+     "endMs": 21442
+    },
+    {
+     "text": "worker.env,",
+     "startMs": 21500,
+     "endMs": 22733
+    },
+    {
+     "text": "nem",
+     "startMs": 22923,
+     "endMs": 23143
+    },
+    {
+     "text": "o",
+     "startMs": 23178,
+     "endMs": 23201
+    },
+    {
+     "text": "ngrok.yml.",
+     "startMs": 23271,
+     "endMs": 24966
+    }
+   ]
+  },
+  {
+   "id": "s24-problemas",
+   "audio": "audio/s24-problemas.mp3",
+   "durationMs": 25855,
+   "words": [
+    {
+     "text": "Se",
+     "startMs": 0,
+     "endMs": 232
+    },
+    {
+     "text": "algo",
+     "startMs": 313,
+     "endMs": 546
+    },
+    {
+     "text": "der",
+     "startMs": 592,
+     "endMs": 720
+    },
+    {
+     "text": "errado,",
+     "startMs": 766,
+     "endMs": 1231
+    },
+    {
+     "text": "olhe",
+     "startMs": 1289,
+     "endMs": 1556
+    },
+    {
+     "text": "o",
+     "startMs": 1591,
+     "endMs": 1614
+    },
+    {
+     "text": "código",
+     "startMs": 1683,
+     "endMs": 2101
+    },
+    {
+     "text": "do",
+     "startMs": 2148,
+     "endMs": 2252
+    },
+    {
+     "text": "erro.",
+     "startMs": 2345,
+     "endMs": 2752
+    },
+    {
+     "text": "Erro",
+     "startMs": 2926,
+     "endMs": 3170
+    },
+    {
+     "text": "401:",
+     "startMs": 3239,
+     "endMs": 4342
+    },
+    {
+     "text": "a",
+     "startMs": 4458,
+     "endMs": 4551
+    },
+    {
+     "text": "chave",
+     "startMs": 4621,
+     "endMs": 4946
+    },
+    {
+     "text": "está",
+     "startMs": 4969,
+     "endMs": 5120
+    },
+    {
+     "text": "errada.",
+     "startMs": 5178,
+     "endMs": 5724
+    },
+    {
+     "text": "Copie",
+     "startMs": 5875,
+     "endMs": 6385
+    },
+    {
+     "text": "de",
+     "startMs": 6467,
+     "endMs": 6548
+    },
+    {
+     "text": "novo.",
+     "startMs": 6606,
+     "endMs": 7047
+    },
+    {
+     "text": "Erro",
+     "startMs": 7291,
+     "endMs": 7558
+    },
+    {
+     "text": "502:",
+     "startMs": 7616,
+     "endMs": 8603
+    },
+    {
+     "text": "o",
+     "startMs": 8719,
+     "endMs": 8835
+    },
+    {
+     "text": "túnel",
+     "startMs": 8893,
+     "endMs": 9149
+    },
+    {
+     "text": "está",
+     "startMs": 9183,
+     "endMs": 9404
+    },
+    {
+     "text": "ligado,",
+     "startMs": 9485,
+     "endMs": 9985
+    },
+    {
+     "text": "mas",
+     "startMs": 10019,
+     "endMs": 10194
+    },
+    {
+     "text": "o",
+     "startMs": 10310,
+     "endMs": 10333
+    },
+    {
+     "text": "worker",
+     "startMs": 10414,
+     "endMs": 10751
+    },
+    {
+     "text": "está",
+     "startMs": 10797,
+     "endMs": 11006
+    },
+    {
+     "text": "parado.",
+     "startMs": 11076,
+     "endMs": 11738
+    },
+    {
+     "text": "Clique",
+     "startMs": 12005,
+     "endMs": 12387
+    },
+    {
+     "text": "em",
+     "startMs": 12494,
+     "endMs": 12738
+    },
+    {
+     "text": "Iniciar.",
+     "startMs": 12888,
+     "endMs": 13560
+    },
+    {
+     "text": "Erro",
+     "startMs": 13769,
+     "endMs": 14036
+    },
+    {
+     "text": "3200",
+     "startMs": 14082,
+     "endMs": 15115
+    },
+    {
+     "text": "do",
+     "startMs": 15162,
+     "endMs": 15266
+    },
+    {
+     "text": "ngrok:",
+     "startMs": 15359,
+     "endMs": 16119
+    },
+    {
+     "text": "o",
+     "startMs": 16301,
+     "endMs": 16387
+    },
+    {
+     "text": "túnel,",
+     "startMs": 16456,
+     "endMs": 16886
+    },
+    {
+     "text": "ou",
+     "startMs": 17014,
+     "endMs": 17188
+    },
+    {
+     "text": "o",
+     "startMs": 17304,
+     "endMs": 17374
+    },
+    {
+     "text": "computador,",
+     "startMs": 17432,
+     "endMs": 18105
+    },
+    {
+     "text": "está",
+     "startMs": 18140,
+     "endMs": 18418
+    },
+    {
+     "text": "desligado.",
+     "startMs": 18476,
+     "endMs": 19196
+    },
+    {
+     "text": "E,",
+     "startMs": 19475,
+     "endMs": 19591
+    },
+    {
+     "text": "se",
+     "startMs": 19614,
+     "endMs": 19707
+    },
+    {
+     "text": "ficar",
+     "startMs": 19754,
+     "endMs": 19963
+    },
+    {
+     "text": "muito",
+     "startMs": 19997,
+     "endMs": 20230
+    },
+    {
+     "text": "lento,",
+     "startMs": 20288,
+     "endMs": 20740
+    },
+    {
+     "text": "use",
+     "startMs": 20915,
+     "endMs": 21135
+    },
+    {
+     "text": "a",
+     "startMs": 21158,
+     "endMs": 21182
+    },
+    {
+     "text": "versão",
+     "startMs": 21228,
+     "endMs": 21530
+    },
+    {
+     "text": "menor",
+     "startMs": 21576,
+     "endMs": 21983
+    },
+    {
+     "text": "do",
+     "startMs": 22041,
+     "endMs": 22110
+    },
+    {
+     "text": "modelo.",
+     "startMs": 22168,
+     "endMs": 22842
+    },
+    {
+     "text": "A",
+     "startMs": 23086,
+     "endMs": 23155
+    },
+    {
+     "text": "tabela",
+     "startMs": 23237,
+     "endMs": 23643
+    },
+    {
+     "text": "completa",
+     "startMs": 23713,
+     "endMs": 24406
+    },
+    {
+     "text": "está",
+     "startMs": 24458,
+     "endMs": 24935
+    },
+    {
+     "text": "no",
+     "startMs": 25054,
+     "endMs": 25193
+    },
+    {
+     "text": "guia.",
+     "startMs": 25274,
+     "endMs": 25855
+    }
+   ]
+  },
+  {
+   "id": "s25-fim",
+   "audio": "audio/s25-fim.mp3",
+   "durationMs": 15072,
+   "words": [
+    {
+     "text": "Pronto!",
+     "startMs": 0,
+     "endMs": 659
+    },
+    {
+     "text": "Agora",
+     "startMs": 968,
+     "endMs": 1466
+    },
+    {
+     "text": "você",
+     "startMs": 1524,
+     "endMs": 1733
+    },
+    {
+     "text": "tem",
+     "startMs": 1780,
+     "endMs": 1907
+    },
+    {
+     "text": "o",
+     "startMs": 1930,
+     "endMs": 1954
+    },
+    {
+     "text": "seu",
+     "startMs": 2000,
+     "endMs": 2128
+    },
+    {
+     "text": "próprio",
+     "startMs": 2198,
+     "endMs": 2557
+    },
+    {
+     "text": "modelo",
+     "startMs": 2604,
+     "endMs": 3033
+    },
+    {
+     "text": "de",
+     "startMs": 3080,
+     "endMs": 3138
+    },
+    {
+     "text": "inteligência",
+     "startMs": 3161,
+     "endMs": 3858
+    },
+    {
+     "text": "artificial,",
+     "startMs": 3881,
+     "endMs": 4824
+    },
+    {
+     "text": "rodando",
+     "startMs": 4972,
+     "endMs": 5385
+    },
+    {
+     "text": "no",
+     "startMs": 5432,
+     "endMs": 5513
+    },
+    {
+     "text": "seu",
+     "startMs": 5582,
+     "endMs": 5757
+    },
+    {
+     "text": "computador,",
+     "startMs": 5803,
+     "endMs": 6581
+    },
+    {
+     "text": "e",
+     "startMs": 6697,
+     "endMs": 6813
+    },
+    {
+     "text": "pode",
+     "startMs": 6871,
+     "endMs": 7127
+    },
+    {
+     "text": "usar",
+     "startMs": 7150,
+     "endMs": 7394
+    },
+    {
+     "text": "de",
+     "startMs": 7428,
+     "endMs": 7498
+    },
+    {
+     "text": "qualquer",
+     "startMs": 7545,
+     "endMs": 7962
+    },
+    {
+     "text": "lugar.",
+     "startMs": 8009,
+     "endMs": 8447
+    },
+    {
+     "text": "O",
+     "startMs": 8738,
+     "endMs": 8806
+    },
+    {
+     "text": "guia",
+     "startMs": 8922,
+     "endMs": 9120
+    },
+    {
+     "text": "completo,",
+     "startMs": 9178,
+     "endMs": 9758
+    },
+    {
+     "text": "com",
+     "startMs": 9781,
+     "endMs": 9932
+    },
+    {
+     "text": "todos",
+     "startMs": 10025,
+     "endMs": 10443
+    },
+    {
+     "text": "os",
+     "startMs": 10513,
+     "endMs": 10594
+    },
+    {
+     "text": "comandos,",
+     "startMs": 10687,
+     "endMs": 11404
+    },
+    {
+     "text": "está",
+     "startMs": 11549,
+     "endMs": 12013
+    },
+    {
+     "text": "no",
+     "startMs": 12104,
+     "endMs": 12250
+    },
+    {
+     "text": "README",
+     "startMs": 12308,
+     "endMs": 12726
+    },
+    {
+     "text": "do",
+     "startMs": 12773,
+     "endMs": 12842
+    },
+    {
+     "text": "projeto.",
+     "startMs": 12889,
+     "endMs": 13539
+    },
+    {
+     "text": "Bons",
+     "startMs": 13783,
+     "endMs": 14062
+    },
+    {
+     "text": "projetos!",
+     "startMs": 14143,
+     "endMs": 15072
+    }
+   ]
+  }
+ ]
+}

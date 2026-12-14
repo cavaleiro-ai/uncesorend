@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+worker.env
+worker_id.txt
+serviceAccount.json
+local_data/
+logs/
+llama.cpp/
+models/
+worker.env.bak*
+agent_workspace/

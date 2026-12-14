@@ -1,0 +1,17 @@
+{
+  "model_repo": "bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF",
+  "model_file": "cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-Q4_K_M.gguf",
+  "models_dir": "models",
+  "llama_cpp_dir": "llama.cpp",
+  "llama_cpp_release": "b10930",
+  "server_host": "127.0.0.1",
+  "server_port": 8080,
+  "ctx_size": 16384,
+  "n_gpu_layers": "auto",
+  "threads": 8,
+  "flash_attn": "on",
+  "extra_server_args": ["-ctk", "q8_0", "-ctv", "q8_0"],
+  "frontend_host": "127.0.0.1",
+  "frontend_port": 7860,
+  "open_browser": true
+}

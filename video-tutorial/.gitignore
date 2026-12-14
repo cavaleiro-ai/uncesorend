@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# arquivo intermediario do narrar.mjs: tem caminhos absolutos do PC e e recriado a cada execucao
+scripts/bruto.json

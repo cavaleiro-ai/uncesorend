@@ -1,0 +1,77 @@
+{
+  "name": "dolphin-chat",
+  "displayName": "Dolphin Chat",
+  "description": "Chat e agente de código com o seu modelo próprio (Dolphin no PC da 3090) dentro do VS Code e do Cursor.",
+  "version": "0.1.3",
+  "publisher": "cavaleiro",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["AI", "Chat", "Programming Languages"],
+  "keywords": ["llm", "chat", "agent", "openai", "dolphin"],
+  "icon": "media/icon.png",
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "dolphin", "title": "Dolphin", "icon": "media/icon.svg" }]
+    },
+    "views": {
+      "dolphin": [{ "type": "webview", "id": "dolphin.chat", "name": "Chat" }]
+    },
+    "commands": [
+      { "command": "dolphin.newChat", "title": "Nova conversa", "category": "Dolphin", "icon": "$(add)" },
+      { "command": "dolphin.history", "title": "Conversas anteriores", "category": "Dolphin", "icon": "$(history)" },
+      { "command": "dolphin.openInTab", "title": "Abrir chat em uma aba", "category": "Dolphin", "icon": "$(link-external)" },
+      { "command": "dolphin.settings", "title": "Configurações", "category": "Dolphin", "icon": "$(gear)" },
+      { "command": "dolphin.setApiKey", "title": "Configurar chave da API", "category": "Dolphin" },
+      { "command": "dolphin.clearApiKey", "title": "Remover chave da API", "category": "Dolphin" },
+      { "command": "dolphin.askSelection", "title": "Perguntar sobre a seleção", "category": "Dolphin" },
+      { "command": "dolphin.fixSelection", "title": "Corrigir a seleção", "category": "Dolphin" }
+    ],
+    "menus": {
+      "view/title": [
+        { "command": "dolphin.newChat", "when": "view == dolphin.chat", "group": "navigation@1" },
+        { "command": "dolphin.history", "when": "view == dolphin.chat", "group": "navigation@2" },
+        { "command": "dolphin.openInTab", "when": "view == dolphin.chat", "group": "navigation@3" },
+        { "command": "dolphin.settings", "when": "view == dolphin.chat", "group": "navigation@4" }
+      ],
+      "editor/context": [
+        { "command": "dolphin.askSelection", "when": "editorHasSelection", "group": "dolphin@1" },
+        { "command": "dolphin.fixSelection", "when": "editorHasSelection", "group": "dolphin@2" }
+      ]
+    },
+    "keybindings": [
+      { "command": "dolphin.openInTab", "key": "ctrl+alt+d", "mac": "cmd+alt+d" },
+      { "command": "dolphin.askSelection", "key": "ctrl+alt+e", "mac": "cmd+alt+e", "when": "editorHasSelection" }
+    ],
+    "configuration": {
+      "title": "Dolphin",
+      "properties": {
+        "dolphin.baseUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:8790/v1",
+          "markdownDescription": "Endereço da API compatível com a OpenAI (com `/v1`). No próprio PC servidor: `http://127.0.0.1:8790/v1`; na rede de casa: `http://IP-DO-SERVIDOR:8790/v1`; pela internet: o endereço do ngrok (painel do servidor → aba 🌐 Acesso).",
+          "order": 1
+        },
+        "dolphin.model": { "type": "string", "default": "dolphin", "description": "Nome do modelo enviado à API.", "order": 2 },
+        "dolphin.defaultMode": {
+          "type": "string", "enum": ["agent", "chat"], "default": "agent",
+          "enumDescriptions": ["Agente: lê, edita arquivos e roda comandos com sua aprovação", "Chat: só conversa"],
+          "description": "Modo das conversas novas.", "order": 3
+        },
+        "dolphin.temperature": { "type": "number", "default": 0.3, "minimum": 0, "maximum": 2, "description": "Criatividade (0 = mais preciso).", "order": 4 },
+        "dolphin.maxTokens": { "type": "number", "default": 4096, "description": "Tamanho máximo de cada resposta, em tokens.", "order": 5 },
+        "dolphin.contextTokens": { "type": "number", "default": 16384, "description": "Contexto do servidor por pedido: use o valor de Contexto da aba Acesso do painel (16384 no padrão do servidor). O histórico antigo é resumido/cortado para caber.", "order": 6 },
+        "dolphin.systemPrompt": { "type": "string", "default": "", "editPresentation": "multilineText", "description": "Instruções extras para todas as conversas (estilo, idioma, regras do projeto).", "order": 7 },
+        "dolphin.agent.maxSteps": { "type": "number", "default": 20, "description": "Máximo de ações do agente por mensagem.", "order": 8 },
+        "dolphin.agent.autoApproveEdits": { "type": "boolean", "default": false, "description": "Aplicar edições de arquivo sem pedir aprovação (comandos sempre pedem).", "order": 9 },
+        "dolphin.agent.commandTimeoutSeconds": { "type": "number", "default": 120, "description": "Tempo máximo de cada comando do agente.", "order": 10 }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node test/live.js",
+    "package": "vsce package --allow-missing-repository --skip-license"
+  }
+}

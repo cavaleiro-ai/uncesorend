@@ -1,0 +1,4 @@
+# modo BACKEND=firebase (antigo, fila no Firestore): pip install -r requirements-firebase.txt
+httpx==0.28.1
+# certificado proprio do HTTPS na rede local (worker/tls.py)
+cryptography>=42

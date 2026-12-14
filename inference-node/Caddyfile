@@ -1,0 +1,26 @@
+# Proxy reverso com HTTPS automático (Let's Encrypt) quando NODE_DOMAIN é um domínio.
+# Com NODE_DOMAIN=:80 serve só HTTP (use apenas em rede privada/VPN).
+{
+    email {$ACME_EMAIL}
+}
+
+{$NODE_DOMAIN} {
+    encode zstd gzip
+
+    request_body {
+        max_size 4MB
+    }
+
+    reverse_proxy gateway:8080 {
+        flush_interval -1
+        transport http {
+            response_header_timeout 900s
+        }
+        header_up X-Forwarded-For {remote_host}
+    }
+
+    log {
+        output stdout
+        format console
+    }
+}

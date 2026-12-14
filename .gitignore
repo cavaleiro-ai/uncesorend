@@ -1,0 +1,63 @@
+# =====================================================================
+# O que NUNCA vai para o GitHub. Cada instalação gera ou baixa isto sozinha.
+# =====================================================================
+
+# ---- segredos: chaves, certificados, túnel ----
+key/
+worker.env
+worker.env.bak*
+*.env
+.env
+worker_id.txt
+serviceAccount.json
+*adminsdk*.json
+*.pem
+*.key
+*.p12
+*.pfx
+ngrok/
+ngrok.yml
+
+# ---- dados pessoais de quem usa: PCs salvos (com chaves), conversas, memória, logs ----
+local_data/
+logs/
+agent_workspace/
+*.log
+
+# ---- programas e modelos baixados pelo instalador (grandes demais) ----
+.venv/
+venv/
+llama.cpp/
+/models/
+firebase-worker/models/
+inference-node/models/*
+!inference-node/models/.gitkeep
+*.gguf
+node_modules/
+
+# ---- arquivos gerados ----
+__pycache__/
+*.pyc
+.pytest_cache/
+.gradio/
+video-tutorial/out/
+_backup*/
+*.bak
+# pacotes antigos da extensão: só o atual vai para o GitHub
+dolphin-chat/*.vsix
+!dolphin-chat/dolphin-chat-0.1.3.vsix
+
+# ---- configurações pessoais do editor e dos assistentes de código ----
+.claude/
+.cursor/
+.vscode/
+CLAUDE.md
+AGENTS.md
+
+# ---- sistema ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# repositório vazio que o Remotion criou (renomeado para os arquivos do vídeo entrarem neste repositório)
+video-tutorial/.git-vazio-remotion/

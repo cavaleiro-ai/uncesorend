@@ -1,0 +1,26 @@
+# Texto fica com fim de linha LF dentro do repositório; cada script sai com o fim de linha que o sistema dele espera
+# (vale para git clone e para o botão "Download ZIP" do GitHub).
+* text=auto
+
+# Windows: o cmd e o PowerShell esperam CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Linux (servidor VPS): LF, senão o bash falha com "\r: command not found"
+*.sh text eol=lf
+Caddyfile text eol=lf
+Dockerfile text eol=lf
+
+# binários: nunca mexer
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.vsix binary
+*.gguf binary
+*.zip binary
+*.mp3 binary
+*.mp4 binary
+*.wav binary

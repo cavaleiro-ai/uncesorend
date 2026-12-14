@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dolphin · local</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ececec'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='17' text-anchor='middle' fill='%23111'%3ED%3C/text%3E%3C/svg%3E">
+<!-- ?v= muda a cada versão: o navegador não usa uma cópia velha guardada (os arquivos também vão com no-cache) -->
+<link rel="stylesheet" href="/static/style.css?v=ram1">
+</head>
+<body>
+<div id="app" class="sb-open">
+
+  <!-- ============ barra lateral ============ -->
+  <aside id="sidebar">
+    <div class="sb-top">
+      <button class="icon" id="sb-close" title="Fechar barra lateral" data-i="sidebar"></button>
+      <button class="icon" id="search-btn" title="Buscar conversas" data-i="search"></button>
+    </div>
+    <div id="search-wrap" hidden>
+      <input id="search" type="text" placeholder="Buscar conversas…" autocomplete="off">
+    </div>
+    <button id="new-chat" class="sb-new" title="Conversa salva neste navegador (fica no HD deste PC)"><span data-i="plus-circle"></span>Novo bate-papo</button>
+    <button id="new-ram" class="sb-new sb-vault" title="Conversa neste mesmo chat que fica só na memória RAM desta aba: nada é salvo no navegador, no chat nem no modelo. Fechar ou recarregar a aba apaga para sempre."><span data-i="lock"></span>Conversa só na RAM</button>
+
+    <div class="sb-scroll" id="sb-list"></div>
+
+    <div class="sb-bottom">
+      <a class="ig-cta" href="https://www.instagram.com/cavaleiro.ai/" target="_blank" rel="noopener" title="Abrir o Instagram @cavaleiro.ai">
+        <span data-i="instagram"></span>
+        <span class="ig-txt"><b>Siga @cavaleiro.ai</b><small>dicas de IA no Instagram</small></span>
+        <span class="ig-go" data-i="external"></span>
+      </a>
+      <button class="sb-item" id="open-settings"><span data-i="sliders"></span>Configurações</button>
+      <div class="model-row" title="Modelo local">
+        <span class="avatar">D</span>
+        <div class="model-txt">
+          <b id="model-name">Dolphin 24B Venice</b>
+          <small id="status"><i></i><span>verificando…</span></small>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ conversa ============ -->
+  <main id="main">
+    <header class="topbar">
+      <div class="tb-left">
+        <button class="icon only-closed" id="sb-open" title="Abrir barra lateral" data-i="sidebar"></button>
+        <button class="icon only-closed" id="new-chat-2" title="Novo bate-papo (salvo no navegador)" data-i="edit"></button>
+        <button class="icon only-closed" id="new-ram-2" title="Conversa só na RAM (some ao fechar a aba)" data-i="lock"></button>
+      </div>
+      <div class="tb-title" id="chat-title" hidden></div>
+      <div id="sysbar" hidden></div>
+      <div class="tb-right">
+        <button class="icon" id="panel-toggle" title="Configurações" data-i="panel"></button>
+      </div>
+    </header>
+
+    <div id="scroller">
+      <div id="ram-box" hidden></div>
+      <div id="thread"></div>
+      <div id="empty">
+        <div class="empty-mark">D</div>
+        <h1>Em que posso ajudar?</h1>
+        <p id="empty-model">Dolphin Mistral 24B · roda 100% no seu PC</p>
+      </div>
+    </div>
+
+    <div id="composer-wrap">
+      <div id="edit-bar" hidden><span>Editando mensagem</span><button id="edit-cancel">Cancelar</button></div>
+      <form id="composer" autocomplete="off">
+        <div id="attachments"></div>
+        <div class="row">
+          <button type="button" class="icon round" id="attach-btn" title="Anexar arquivo de texto" data-i="plus"></button>
+          <input type="file" id="file-input" multiple hidden>
+          <textarea id="input" rows="1" placeholder="Pergunte qualquer coisa…" autocomplete="off"></textarea>
+          <div class="preset-wrap">
+            <button type="button" id="preset-btn" title="Modo de resposta e modelo"><span id="preset-name">Preciso</span><span id="preset-model"></span><span data-i="chev"></span></button>
+            <div id="preset-menu" hidden></div>
+          </div>
+          <button type="button" class="send" id="send-btn" title="Enviar" data-i="arrow-up" disabled></button>
+        </div>
+      </form>
+      <div class="foot"><span id="foot-txt">Local e privado · as conversas ficam salvas só neste navegador</span> · <a href="https://www.instagram.com/cavaleiro.ai/" target="_blank" rel="noopener">siga @cavaleiro.ai no Instagram</a></div>
+    </div>
+  </main>
+
+  <!-- ============ painel de configurações ============ -->
+  <aside id="panel">
+    <div class="pn-head">
+      <b>Configurações</b>
+      <button class="icon" id="panel-close" title="Fechar" data-i="x"></button>
+    </div>
+    <div class="pn-scroll" id="panel-body"></div>
+    <div class="pn-foot">
+      <button id="reset-btn">Restaurar padrões</button>
+      <span id="saved-hint">salvo</span>
+    </div>
+  </aside>
+</div>
+
+<div id="toast" hidden></div>
+
+<script src="/static/vendor/marked.min.js"></script>
+<script src="/static/app.js?v=ram1"></script>
+</body>
+</html>
