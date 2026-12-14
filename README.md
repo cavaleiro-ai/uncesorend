@@ -151,7 +151,9 @@ fora de casa. (A pasta do servidor se chama `firebase-worker` por motivo histór
    irm https://raw.githubusercontent.com/cavaleiro-ai/uncesorend/main/instalar-web.ps1 | iex
    ```
 
-3. Pronto: a instalação começou nessa mesma janela. Siga para o [Passo 2](#passo-2--instalar-uma-vez).
+3. Primeiro aparece o resumo dos **Termos de Uso**: digite **S** e aperte **Enter** para aceitar (**L** abre o texto
+   completo no navegador; **N** cancela sem baixar nada). Aí a instalação começa nessa mesma janela. Siga para o
+   [Passo 2](#passo-2--instalar-uma-vez).
 
 > 🔎 O comando baixa o arquivo [`instalar-web.ps1`](instalar-web.ps1) deste projeto e o executa. Ele é curto: dá para
 > ler antes o que ele faz. Quer outra pasta? Antes do comando, rode `$env:UNCESOREND_PASTA = 'D:\IA\uncesorend'`.
@@ -196,12 +198,13 @@ C:\uncesorend\instalar.bat
 A instalação acontece numa janela que mostra o andamento: a do PowerShell (Opção A) ou a janela preta do
 `instalar.bat` (Opções B e C). **Na primeira vez**, antes de mexer em qualquer coisa, ele mostra um resumo dos
 **Termos de Uso**: digite **S** e aperte **Enter** para aceitar (**L** abre o texto completo no Bloco de Notas; **N**
-cancela sem mudar nada no PC). Depois disso, **você só espera**. O instalador confere o PC, escolhe a versão do modelo
-e instala, uma vez só, o que o chat e o servidor usam:
+cancela sem mudar nada no PC). Na Opção A, essa pergunta já veio antes de baixar e não se repete. Depois disso, **você
+só espera**. O instalador confere o PC, escolhe a versão do modelo e instala, uma vez só, o que o chat e o servidor
+usam:
 
 | Na tela | O que acontece | Tempo |
 |---|---|---|
-| `TERMOS DE USO E LICENÇA` | resumo dos [Termos de Uso](TERMOS_DE_USO.md) e da [Licença](LICENSE); continua com **S** + **Enter**. Só na primeira vez: o aceite fica em `local_data\termos_aceitos.txt` | o tempo de ler |
+| `TERMOS DE USO E LICENÇA` | resumo dos [Termos de Uso](TERMOS_DE_USO.md) e da [Licença](LICENSE); continua com **S** + **Enter**. Só na primeira vez (na Opção A, aparece antes de baixar): o aceite fica em `local_data\termos_aceitos.txt` | o tempo de ler |
 | `[1/6] Conferindo este PC` | lê a placa de vídeo, a memória dela (VRAM), o driver e o espaço no disco, e escolhe a versão do modelo (tabela abaixo) | segundos |
 | `[2/6] Python 3.12` | se faltar, instala só para o seu usuário, sem pedir senha de administrador | 1 a 2 min, só se faltar |
 | `[3/6] Chat no navegador` | cria a pasta `.venv` com as bibliotecas do chat (não mexe no resto do seu PC) | menos de 1 min |

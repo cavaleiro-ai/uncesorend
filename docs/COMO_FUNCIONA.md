@@ -323,7 +323,11 @@ sem perguntar; sem teclado (entrada redirecionada ou `-NonInteractive`) e sem es
    e o servidor usam o mesmo motor e o mesmo `.gguf`.
 
 O `instalar-web.ps1` é a versão de um passo (`irm … | iex`): baixa o ZIP do GitHub, copia para `C:\uncesorend` com o
-`robocopy` (numa instalação existente, só sobrescreve os arquivos do projeto) e chama o `instalar.ps1`.
+`robocopy` (numa instalação existente, só sobrescreve os arquivos do projeto) e chama o `instalar.ps1`. Numa pasta sem
+aceite registrado (e sem `UNCESOREND_ACEITO_TERMOS=1`), ele pede o aceite dos termos (`S`; `L` abre os textos no
+navegador) **antes de baixar**; com o aceite, grava o `local_data\termos_aceitos.txt` com a versão lida do
+`instalar.ps1` baixado, e o `instalar.ps1` não pergunta de novo. O arquivo é só ASCII (o `irm | iex` não aceita BOM):
+os textos com acento da tela vêm como códigos `\uXXXX`, convertidos na hora pelo `[regex]::Unescape`.
 
 **O que fica onde:** Python e pacotes em `.venv\` e `firebase-worker\.venv\`; binários e DLLs em `llama.cpp\`; modelo
 em `models\`; logs em `logs\`. Nada vai para o registro, `%APPDATA%` ou `Program Files`. Fora da pasta só ficam o
