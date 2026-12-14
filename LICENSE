@@ -1,0 +1,182 @@
+LICENÇA DE USO LIVRE COM CRÉDITO OBRIGATÓRIO - CAVALEIRO AI
+Versão 1.0, de 14 de dezembro de 2026
+
+Copyright (c) 2026 Cavaleiro AI (@cavaleiro.ai) - https://www.instagram.com/cavaleiro.ai/
+Projeto uncesorend - https://github.com/cavaleiro-ai/uncesorend
+
+Todos os direitos são reservados ao Autor, exceto as permissões concedidas por esta Licença.
+
+
+1. DEFINIÇÕES
+
+"Software": o projeto uncesorend, isto é, todo o conteúdo do Repositório Oficial (código-fonte, scripts,
+instaladores, chat no navegador, servidor, painel, extensão Dolphin Chat, documentação, imagens, áudios e o projeto
+do vídeo tutorial), em qualquer versão, inclusive os pacotes gerados a partir dele (como o arquivo .vsix da
+extensão), exceto os Componentes de Terceiros.
+
+"Autor": Cavaleiro AI (@cavaleiro.ai), nome pelo qual o criador do Software se identifica (art. 12 da Lei
+nº 9.610/1998), titular dos direitos sobre o Software.
+
+"Repositório Oficial": https://github.com/cavaleiro-ai/uncesorend
+
+"Obra Derivada": qualquer versão modificada, adaptada, traduzida ou ampliada do Software, e qualquer programa,
+serviço, site ou material que incorpore o Software, no todo ou em parte.
+
+"Você": qualquer pessoa, física ou jurídica, que use, copie, modifique ou distribua o Software.
+
+"Termos de Uso": o arquivo TERMOS_DE_USO.md do Repositório Oficial, que faz parte desta Licença.
+
+"Componentes de Terceiros": programas, bibliotecas, modelos de inteligência artificial e serviços de outros
+titulares que o Software usa, baixa ou inclui (item 7).
+
+
+2. PERMISSÕES
+
+Desde que cumpra todas as condições desta Licença e dos Termos de Uso, Você recebe, gratuitamente, permissão
+mundial, não exclusiva e por prazo indeterminado para:
+
+  a) usar o Software para qualquer finalidade lícita;
+  b) copiar, modificar, adaptar, traduzir e criar Obras Derivadas;
+  c) publicar e distribuir, gratuitamente, o Software e Obras Derivadas.
+
+
+3. CRÉDITO OBRIGATÓRIO
+
+3.1. Onde o crédito ao Autor já existe no Software, ele deve permanecer, visível, legível e com o link funcionando
+     para https://www.instagram.com/cavaleiro.ai/, em especial:
+       a) no chat no navegador: o botão "Siga @cavaleiro.ai - dicas de IA no Instagram", na barra lateral, e o
+          link "siga @cavaleiro.ai no Instagram", no rodapé;
+       b) no README: o aviso de licença do topo e as seções "Licença e Termos de Uso" e "Créditos".
+
+3.2. Toda Obra Derivada com interface (tela, página, painel, janela, aplicativo, site, bot ou similar) deve mostrar,
+     sem depender de nenhuma configuração, em lugar que o usuário vê no uso normal (como a tela principal, a barra
+     lateral ou o rodapé), o crédito abaixo, com o link funcionando:
+
+         Baseado no uncesorend, de Cavaleiro AI - Siga @cavaleiro.ai no Instagram
+         https://www.instagram.com/cavaleiro.ai/
+
+     Se a Obra Derivada mantiver o chat no navegador, ela mantém também os dois elementos do item 3.1, letra a.
+
+3.3. O mesmo crédito deve constar na documentação (README ou equivalente), na página onde a Obra Derivada é
+     publicada ou baixada (repositório, site, loja de extensões) e em qualquer tela "Sobre" ou "Créditos" dela.
+
+3.4. Se Você oferecer o Software ou uma Obra Derivada para outras pessoas usarem pela rede ou pela internet,
+     inclusive como serviço, sem entregar cópia, o crédito deve aparecer para essas pessoas na interface que elas
+     usam ou, se não houver interface, na documentação ou na página do serviço.
+
+3.5. É proibido remover, esconder, encobrir, reduzir até ficar ilegível, deslocar para lugar que só aparece com
+     clique ou configuração extra, tornar desativável, alterar o texto ou o endereço, quebrar o link ou substituir o
+     crédito ao Autor por crédito a outra pessoa, seja editando os arquivos, seja por código, estilo (CSS),
+     configuração, extensão ou qualquer outro meio distribuído junto com o Software ou a Obra Derivada.
+
+3.6. É permitido traduzir o texto do crédito, ajustar cor, fonte, tamanho e posição ao visual da Obra Derivada,
+     desde que continue visível e legível, e acrescentar o seu próprio crédito ao lado, sem esconder nem diminuir o
+     do Autor.
+
+
+4. OUTRAS CONDIÇÕES
+
+4.1. Avisos. Toda cópia do Software e toda Obra Derivada deve incluir, sem alteração, este arquivo LICENSE, o
+     arquivo TERMOS_DE_USO.md e o aviso de copyright do topo. Você pode acrescentar os seus próprios termos, desde
+     que não reduzam nem contradigam estes.
+
+4.2. Gratuidade. O Software e as Obras Derivadas só podem ser distribuídos gratuitamente. É proibido vender, alugar,
+     sublicenciar mediante pagamento ou cobrar pelo download, pelo uso ou pelo acesso ao Software ou a Obras
+     Derivadas, sozinhos ou como parte de outro produto ou serviço pago. Continua permitido usar o Software no seu
+     próprio trabalho, inclusive em empresas, e cobrar por um serviço seu, como instalar ou configurar o Software
+     para alguém, desde que o Software seja entregue gratuitamente, com esta Licença, os Termos de Uso e o crédito
+     ao Autor.
+
+4.3. Versões modificadas. Uma Obra Derivada deve informar, de forma clara, que foi modificada e por quem, e não pode
+     se apresentar como a versão oficial nem sugerir que o Autor a aprova, patrocina ou responde por ela.
+
+4.4. Nome e imagem. Além do crédito exigido no item 3, o nome "Cavaleiro AI", o perfil @cavaleiro.ai e a identidade
+     visual do Autor não podem ser usados para divulgar Obras Derivadas, produtos ou serviços sem autorização por
+     escrito do Autor.
+
+4.5. Termos de Uso. Quem baixa, instala, usa, copia, modifica ou distribui o Software aceita também os Termos de Uso.
+     Quem distribui o Software ou uma Obra Derivada deve repassar os Termos de Uso a quem recebe.
+
+
+5. TÉRMINO
+
+5.1. O descumprimento de qualquer condição desta Licença ou dos Termos de Uso encerra automaticamente todas as
+     permissões desta Licença, sem necessidade de aviso.
+
+5.2. As permissões voltam a valer se Você corrigir todo o descumprimento em até 30 (trinta) dias contados de quando
+     tomou conhecimento dele, por aviso do Autor ou de outro modo. Em caso de novo descumprimento, elas só voltam
+     com autorização expressa do Autor.
+
+5.3. O término não afasta a responsabilidade pelo que foi feito antes dele, nem prejudica quem recebeu cópias de
+     Você e cumpre esta Licença. Os itens 6, 7 e 10 continuam valendo depois do término.
+
+
+6. AUSÊNCIA DE GARANTIA E DE RESPONSABILIDADE
+
+O SOFTWARE É FORNECIDO GRATUITAMENTE, PARA FINS ACADÊMICOS, "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE NENHUM
+TIPO, EXPRESSA OU IMPLÍCITA, INCLUSIVE DE FUNCIONAMENTO, DESEMPENHO, SEGURANÇA, PRECISÃO, COMPATIBILIDADE, ADEQUAÇÃO
+A UMA FINALIDADE ESPECÍFICA, AUSÊNCIA DE DEFEITOS OU NÃO VIOLAÇÃO DE DIREITOS DE TERCEIROS.
+
+NA MÁXIMA EXTENSÃO PERMITIDA PELA LEI, O AUTOR, OS COLABORADORES DO PROJETO E QUEM DISTRIBUIU O SOFTWARE CONFORME
+ESTA LICENÇA NÃO RESPONDEM POR NENHUM DANO, PERDA, CUSTO, MULTA OU RECLAMAÇÃO, DE QUALQUER NATUREZA, MATERIAL OU
+MORAL, DIRETO OU INDIRETO, INCLUSIVE PERDA DE DADOS, DANO A EQUIPAMENTO, INVASÃO, LUCROS CESSANTES E DANOS A
+TERCEIROS, DECORRENTE DO DOWNLOAD, DA INSTALAÇÃO, DO USO OU DA IMPOSSIBILIDADE DE USO DO SOFTWARE, OU DO CONTEÚDO
+GERADO POR ELE, AINDA QUE TENHAM SIDO AVISADOS DESSA POSSIBILIDADE. O USO É FEITO POR SUA CONTA E RISCO. OS TERMOS DE
+USO DETALHAM ESTAS CONDIÇÕES.
+
+
+7. COMPONENTES DE TERCEIROS
+
+O Software usa, baixa ou inclui componentes de outros titulares. Eles NÃO são cobertos por esta Licença, continuam
+regidos pelas licenças e termos dos seus titulares, e cabe a Você cumpri-los. Entre eles:
+
+  - o modelo de inteligência artificial (como o Dolphin-Mistral-24B), baixado do Hugging Face, sob a licença
+    indicada na página do modelo;
+  - o llama.cpp, o motor que roda o modelo, baixado do repositório do projeto llama.cpp;
+  - a biblioteca marked (arquivos marked.min.js em app/web/vendor e em dolphin-chat/media), sob a licença MIT, com o
+    aviso de copyright no próprio arquivo;
+  - o Python e as bibliotecas instaladas pelo pip, listadas nos arquivos requirements*.txt;
+  - o Remotion e as demais dependências do projeto do vídeo (video-tutorial/package.json); o Remotion tem licença
+    própria, que pode exigir licença paga de empresas;
+  - o ngrok, os drivers NVIDIA e o CUDA, o Windows, os navegadores e os editores (Visual Studio Code, Cursor).
+
+Nada nesta Licença concede direitos sobre esses componentes.
+
+
+8. CONTRIBUIÇÕES
+
+Quem envia contribuições ao Repositório Oficial (pull requests, código, textos, imagens ou outros materiais) declara
+ter o direito de enviá-las e concorda que sejam distribuídas sob esta Licença e os Termos de Uso, inclusive em
+versões futuras deles.
+
+
+9. NOVAS VERSÕES DESTA LICENÇA
+
+O Autor pode publicar novas versões desta Licença no Repositório Oficial. Cada cópia do Software continua regida pela
+versão que a acompanha, mas Você pode escolher seguir uma versão mais nova.
+
+
+10. LEI APLICÁVEL, FORO E INTERPRETAÇÃO
+
+Esta Licença é regida pelas leis da República Federativa do Brasil, em especial a Lei nº 9.609/1998 (programas de
+computador) e a Lei nº 9.610/1998 (direitos autorais). Fica eleito o foro da comarca do domicílio do Autor, exceto
+quando a lei garantir outro foro. Se alguma disposição for considerada inválida, as demais continuam valendo, e a
+inválida vale na máxima extensão permitida. O texto em português prevalece sobre qualquer tradução.
+
+
+------------------------------------------------------------------------------------------------------------------
+SUMMARY IN ENGLISH (for convenience only; the Portuguese text above is the binding version)
+
+You may use, copy, modify and share this software for free, for any lawful purpose, as long as you:
+  1. keep the credit to the author visible and working: the "Siga @cavaleiro.ai" (Follow @cavaleiro.ai) button and
+     footer link to https://www.instagram.com/cavaleiro.ai/ in the chat, and the credit "Based on uncesorend, by
+     Cavaleiro AI - Follow @cavaleiro.ai on Instagram" in any derivative work, its documentation, its download page
+     and any network service built on it; it may not be removed, hidden or made optional;
+  2. include this LICENSE and TERMOS_DE_USO.md (the Terms of Use) in every copy;
+  3. do not sell, rent or charge for the software or derivative works (charging for your own installation or setup
+     service is allowed if the software itself is handed over for free);
+  4. state that modified versions were modified, and do not imply the author endorses them.
+Breaking these conditions ends your permissions; fixing it within 30 days restores them.
+The software is provided "as is", for academic purposes, without any warranty, and to the maximum extent permitted
+by law the author is not liable for any damage. Third-party components keep their own licenses. Downloading,
+installing or using the software means you accept the Terms of Use. Governing law: Brazil.

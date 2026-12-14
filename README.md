@@ -4,6 +4,11 @@ Rode um modelo de linguagem grande (**Dolphin-Mistral-24B**) **na sua placa de v
 editor de código (Cursor / VS Code) ou pelo seu próprio programa — **de qualquer lugar da internet** — com uma API
 **igual à da OpenAI**. Sem mensalidade, sem limite de mensagens e sem mandar seus dados para ninguém.
 
+> 📜 **Projeto acadêmico, gratuito e sem garantias**, criado por **Cavaleiro AI**. Ao baixar, instalar ou usar, você
+> aceita os **[Termos de Uso](TERMOS_DE_USO.md)** e a **[Licença](LICENSE)**: pode usar, copiar, modificar e
+> compartilhar de graça, mantendo o crédito **Siga [@cavaleiro.ai](https://www.instagram.com/cavaleiro.ai/) no
+> Instagram**. Resumo em [Licença e Termos de Uso](#-licença-e-termos-de-uso).
+
 <p align="center">
   <img src="docs/img/painel-estado.png" alt="Painel do servidor mostrando worker ativo, motor pronto e uso da GPU" width="900">
 </p>
@@ -50,6 +55,8 @@ editor de código (Cursor / VS Code) ou pelo seu próprio programa — **de qual
 19. [Outros recursos do projeto](#-outros-recursos-do-projeto)
 20. [Estrutura das pastas](#-estrutura-das-pastas)
 21. [Para desenvolvedores](#-para-desenvolvedores)
+22. [Licença e Termos de Uso](#-licença-e-termos-de-uso)
+23. [Créditos](#créditos)
 
 ### Escolha o seu caminho
 
@@ -131,6 +138,9 @@ fora de casa. (A pasta do servidor se chama `firebase-worker` por motivo histór
 
 ## Passo 1 — Baixar o projeto
 
+> 📜 Ao baixar, você aceita os [Termos de Uso](TERMOS_DE_USO.md) e a [Licença](LICENSE) do projeto (resumo em
+> [Licença e Termos de Uso](#-licença-e-termos-de-uso)).
+
 **Opção A — um comando (recomendada).** Baixa o projeto para `C:\uncesorend` e já começa a instalação:
 
 1. Aperte a tecla **Windows**, digite `PowerShell` e aperte **Enter**. Abre uma janela azul (ou preta).
@@ -184,11 +194,14 @@ C:\uncesorend\instalar.bat
 ## Passo 2 — Instalar (uma vez)
 
 A instalação acontece numa janela que mostra o andamento: a do PowerShell (Opção A) ou a janela preta do
-`instalar.bat` (Opções B e C). **Você só espera.** O instalador confere o PC, escolhe a versão do modelo e instala, uma
-vez só, o que o chat e o servidor usam:
+`instalar.bat` (Opções B e C). **Na primeira vez**, antes de mexer em qualquer coisa, ele mostra um resumo dos
+**Termos de Uso**: digite **S** e aperte **Enter** para aceitar (**L** abre o texto completo no Bloco de Notas; **N**
+cancela sem mudar nada no PC). Depois disso, **você só espera**. O instalador confere o PC, escolhe a versão do modelo
+e instala, uma vez só, o que o chat e o servidor usam:
 
 | Na tela | O que acontece | Tempo |
 |---|---|---|
+| `TERMOS DE USO E LICENÇA` | resumo dos [Termos de Uso](TERMOS_DE_USO.md) e da [Licença](LICENSE); continua com **S** + **Enter**. Só na primeira vez: o aceite fica em `local_data\termos_aceitos.txt` | o tempo de ler |
 | `[1/6] Conferindo este PC` | lê a placa de vídeo, a memória dela (VRAM), o driver e o espaço no disco, e escolhe a versão do modelo (tabela abaixo) | segundos |
 | `[2/6] Python 3.12` | se faltar, instala só para o seu usuário, sem pedir senha de administrador | 1 a 2 min, só se faltar |
 | `[3/6] Chat no navegador` | cria a pasta `.venv` com as bibliotecas do chat (não mexe no resto do seu PC) | menos de 1 min |
@@ -223,6 +236,7 @@ suspender enquanto baixa.
 
 | Apareceu na tela | O que fazer |
 |---|---|
+| `Instalação cancelada: sem aceitar os Termos de Uso e a Licença não dá para instalar` | os termos não foram aceitos (ou a janela não tinha teclado). Rode de novo e digite **S** e **Enter**. Em instalação automática, rode antes `$env:UNCESOREND_ACEITO_TERMOS = '1'` |
 | `ATENÇÃO: não achei placa de vídeo NVIDIA, ou o driver dela não está instalado` | sem placa NVIDIA, o instalador põe só o chat. Se o PC tem placa NVIDIA, instale o driver em [nvidia.com/drivers](https://www.nvidia.com/drivers), reinicie e rode o instalador de novo |
 | `ATENÇÃO: o driver da NVIDIA (…) é antigo` | a instalação continua, mas o motor precisa do driver 550 ou mais novo: atualize em [nvidia.com/drivers](https://www.nvidia.com/drivers) e reinicie o PC antes de ligar o modelo |
 | `[erro] o disco tem … GB livres e a instalação precisa de uns … GB` | libere espaço (Lixeira, Downloads) e rode de novo |
@@ -1551,7 +1565,8 @@ deve ter uns **2 GB a menos que a memória da sua placa** para rodar rápido.
 1. Feche as janelas pretas (servidor e chat).
 2. Rode o comando da [Opção A do Passo 1](#passo-1--baixar-o-projeto) de novo (se instalou em outra pasta, rode antes
    o mesmo `$env:UNCESOREND_PASTA`). Ele baixa os arquivos novos por cima dos antigos e roda o instalador, que só
-   instala o que mudou: leva segundos.
+   instala o que mudou: leva segundos. Se você ainda não aceitou os [Termos de Uso](TERMOS_DE_USO.md), ou se eles
+   mudaram de versão, o instalador pede o aceite antes (**S** + **Enter**).
 
 Instalou pelo ZIP? Baixe o ZIP novo, extraia numa pasta temporária (ex.: `C:\novo`), copie tudo de dentro dela
 (**Ctrl+A**, **Ctrl+C**) para `C:\uncesorend` (**Ctrl+V** → **Substituir os arquivos no destino**) e dê dois cliques
@@ -1765,6 +1780,8 @@ uncesorend/
 ├─ instalar.bat              ▶ instala tudo (uma vez; rodar de novo continua downloads e atualiza)
 ├─ instalar.ps1              o instalador em si (o instalar.bat chama este)
 ├─ instalar-web.ps1          o comando de um passo (Passo 1, Opção A): baixa o projeto e chama o instalar.ps1
+├─ LICENSE                   a licença: uso livre e gratuito, com crédito obrigatório a @cavaleiro.ai
+├─ TERMOS_DE_USO.md          os termos de uso: fins acadêmicos, sem garantias, responsabilidades
 ├─ start.bat                 ▶ liga o servidor (abre o painel)
 ├─ start_chat.bat            ▶ abre o chat no navegador
 ├─ start_cofre.bat           ▶ abre o cofre (conversa e notas só na RAM) sem o chat
@@ -1794,7 +1811,7 @@ uncesorend/
 ├─ cofre/                    o cofre: memória travada e zerada, janela, testes (docs/COFRE.md)
 ├─ dolphin-chat/             extensão do Cursor / VS Code (+ o .vsix pronto)
 ├─ docs/                     este guia: imagens, como funciona, chat local
-├─ local_data/  logs/        configurações salvas do chat e log do motor (fora do Git)
+├─ local_data/  logs/        configurações salvas do chat, aceite dos termos e log do motor (fora do Git)
 ├─ ngrok/                    ngrok.exe e ngrok.yml, criados por você no Passo 7 (fora do Git)
 ├─ video-tutorial/           vídeo tutorial (Remotion)
 └─ inference-node/           versão para servidor Linux
@@ -1818,6 +1835,9 @@ cd /d C:\uncesorend\firebase-worker
 :: --- na pasta principal ---
 cd /d C:\uncesorend
 
+:: instalar sem perguntas (PC de testes): aceita os Termos de Uso e não pergunta o que abrir no fim
+instalar.bat --aceito-termos --sem-abrir
+
 :: testes do cofre (48; o -B é obrigatório; os de https usam o .venv do worker para gerar certificados)
 .venv\Scripts\python -B -X utf8 -m unittest cofre.testes.test_cofre -v
 
@@ -1834,10 +1854,35 @@ npx @vscode/vsce package --allow-missing-repository --skip-license
 
 ---
 
+## 📜 Licença e Termos de Uso
+
+Este projeto foi feito **para fins acadêmicos** (estudo, ensino e pesquisa), é **gratuito** e vem **sem garantia
+nenhuma**. Ao baixar, instalar ou usar, você aceita os **[Termos de Uso](TERMOS_DE_USO.md)** e a
+**[Licença](LICENSE)**. Na primeira instalação, o instalador mostra um resumo e pede o aceite. Em resumo:
+
+- ✅ **Pode:** usar para qualquer finalidade lícita, copiar, modificar, traduzir e compartilhar, de graça.
+- 📌 **Precisa:** manter o crédito **Siga [@cavaleiro.ai](https://www.instagram.com/cavaleiro.ai/) no Instagram**
+  visível e com o link funcionando (no chat: o botão da barra lateral e o link do rodapé), também nas versões
+  modificadas e quando oferecer o projeto a outras pessoas pela rede; levar junto os arquivos `LICENSE` e
+  `TERMOS_DE_USO.md`; avisar que a versão foi modificada.
+- 🚫 **Não pode:** vender, alugar ou cobrar pelo projeto ou por versões modificadas; remover, esconder ou alterar o
+  crédito; usar para qualquer fim ilegal; usar se tiver menos de 18 anos.
+- ⚠️ **Responsabilidade:** o modelo não tem censura e pode errar, inventar ou gerar conteúdo ofensivo ou ilegal. O que
+  você pede, o que faz com as respostas, o seu PC, os seus dados e quem você deixa usar são responsabilidade **só
+  sua**. O autor não responde por nenhum dano, na máxima extensão permitida pela lei.
+
+O modelo, o llama.cpp, as bibliotecas e os programas que o instalador baixa são de terceiros e têm licenças
+próprias (item 7 da [Licença](LICENSE)).
+
+---
+
 ## Créditos
 
+- Criado por **Cavaleiro AI**: siga [@cavaleiro.ai no Instagram](https://www.instagram.com/cavaleiro.ai/) para mais
+  dicas de IA.
 - Modelo: [Dolphin-Mistral-24B-Venice-Edition](https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition)
   (dphn / Cognitive Computations), GGUF por [bartowski](https://huggingface.co/bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF).
 - Motor: [llama.cpp](https://github.com/ggml-org/llama.cpp) · Túnel: [ngrok](https://ngrok.com).
 
-> ⚖️ Este é um modelo **sem filtros de conteúdo**. Você é responsável pelo uso que faz dele e pelo que expõe na internet.
+> ⚖️ Este é um modelo **sem filtros de conteúdo**. Você é responsável pelo uso que faz dele e pelo que expõe na
+> internet. Veja os [Termos de Uso](TERMOS_DE_USO.md).

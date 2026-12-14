@@ -297,6 +297,12 @@ o endereço e se aquele PC respondeu.
 Um instalador só, para o chat e o servidor. O `instalar.ps1` é idempotente: cada passo é pulado se já estiver feito, e
 os downloads retomam de onde pararam.
 
+Antes de mudar qualquer coisa no PC, ele mostra o resumo dos Termos de Uso (`TERMOS_DE_USO.md`) e da Licença
+(`LICENSE`) e só continua com o aceite (`S` + Enter; `L` abre os dois no Bloco de Notas; `N` sai com código 1). O
+aceite vai para `local_data\termos_aceitos.txt` com a versão dos termos (`$TermosVersao`), e o instalador só pergunta
+de novo quando essa versão muda. Em instalação automática, `--aceito-termos` ou `UNCESOREND_ACEITO_TERMOS=1` aceitam
+sem perguntar; sem teclado (entrada redirecionada ou `-NonInteractive`) e sem essa opção, ele cancela.
+
 1. **Confere o PC:** Windows 64 bits, placa NVIDIA e VRAM (`nvidia-smi --query-gpu=name,memory.total,driver_version`),
    driver (avisa abaixo do 550) e espaço no disco (tamanho do modelo + 2 GB). Sem placa NVIDIA, instala só o chat.
 2. **Escolhe o modelo:** o de `--modelo`; senão o que já estiver baixado (`GGUF_FILE` do servidor ou `model_file` do

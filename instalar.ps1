@@ -5,9 +5,13 @@
 #                                   (ou o nome exato de um .gguf; com --repo dono/repositorio, de outro repositório)
 #   instalar.bat --so-chat          só o chat, para usar o modelo de OUTRO PC da rede (não baixa motor nem modelo)
 #   instalar.bat --sem-abrir        não pergunta o que abrir no fim
+#   instalar.bat --aceito-termos    aceita os Termos de Uso e a Licença sem perguntar (para instalação automática)
 #
 # As mesmas opções valem por variável de ambiente (útil com o comando da internet, instalar-web.ps1):
-#   UNCESOREND_MODELO, UNCESOREND_REPO, UNCESOREND_SO_CHAT=1, UNCESOREND_SEM_ABRIR=1
+#   UNCESOREND_MODELO, UNCESOREND_REPO, UNCESOREND_SO_CHAT=1, UNCESOREND_SEM_ABRIR=1, UNCESOREND_ACEITO_TERMOS=1
+#
+# Na primeira vez, antes de mexer em qualquer coisa, ele mostra o resumo dos Termos de Uso (TERMOS_DE_USO.md) e da
+# Licença (LICENSE) e só continua com o aceite (S). O aceite fica em local_data\termos_aceitos.txt.
 #
 # Tudo fica dentro desta pasta: .venv\ (chat), firebase-worker\.venv\ (servidor), llama.cpp\ (motor) e models\
 # (modelo). Fora dela só vai o Python 3.12, se faltar: instalado para o seu usuário, sem senha de administrador.
@@ -28,6 +32,7 @@ function Depois([string]$nome) {
 }
 $SoChat = (Tem '--so-chat') -or (Tem '-SoChat') -or ($env:UNCESOREND_SO_CHAT -eq '1')
 $SemAbrir = (Tem '--sem-abrir') -or ($env:UNCESOREND_SEM_ABRIR -eq '1')
+$AceitoTermos = (Tem '--aceito-termos') -or ($env:UNCESOREND_ACEITO_TERMOS -eq '1')
 $ModeloPedido = Depois '--modelo'
 if (-not $ModeloPedido) { $ModeloPedido = [string]$env:UNCESOREND_MODELO }
 $RepoPedido = Depois '--repo'
@@ -219,12 +224,88 @@ function Preparar-Venv([string]$pasta, [string]$nome) {
     return $vpy
 }
 
+# ------------------------------------------------------------------------------------------------ termos de uso
+# Mostra o resumo dos Termos de Uso e da Licença e só segue com o aceite. Fica registrado em
+# local_data\termos_aceitos.txt: rodar de novo não pergunta outra vez, até mudar a versão dos termos.
+$TermosVersao = '1.0'
+$TermosMarca = Join-Path $Raiz 'local_data\termos_aceitos.txt'
+function Termos-Aceitos {
+    if (-not (Test-Path -LiteralPath $TermosMarca)) { return $false }
+    try { $t = [IO.File]::ReadAllText($TermosMarca) } catch { return $false }
+    return ($t -match ('(?m)^versao=' + [regex]::Escape($TermosVersao) + '\s*$'))
+}
+function Gravar-Aceite([string]$como) {
+    New-Item -ItemType Directory -Force -Path (Split-Path -Parent $TermosMarca) | Out-Null
+    $linhas = @("versao=$TermosVersao", "aceito_em=$((Get-Date).ToString('yyyy-MM-dd HH:mm:ss zzz'))", "como=$como",
+        'textos=TERMOS_DE_USO.md e LICENSE, na pasta do projeto')
+    [IO.File]::WriteAllText($TermosMarca, (($linhas -join "`r`n") + "`r`n"), $Utf8)
+}
+function Abrir-Termos {
+    $abriu = $false
+    foreach ($f in @('TERMOS_DE_USO.md', 'LICENSE')) {
+        $p = Join-Path $Raiz $f
+        if (Test-Path -LiteralPath $p) { Start-Process -FilePath 'notepad.exe' -ArgumentList ('"' + $p + '"'); $abriu = $true }
+    }
+    if ($abriu) { Write-Host ' Abri o texto completo no Bloco de Notas. Depois de ler, responda aqui.' }
+    else { Write-Host ' Não achei os textos nesta pasta. Leia em https://github.com/cavaleiro-ai/uncesorend/blob/main/TERMOS_DE_USO.md' }
+}
+function Pedir-Aceite {
+    if (Termos-Aceitos) { return }
+    if ($AceitoTermos) {
+        Gravar-Aceite 'opção --aceito-termos ou variável UNCESOREND_ACEITO_TERMOS=1'
+        Write-Host ''
+        Write-Host " Termos de Uso e Licença (versão $TermosVersao) aceitos pela opção de instalação automática." -ForegroundColor DarkGray
+        return
+    }
+    Write-Host ''
+    Write-Host ' TERMOS DE USO E LICENÇA: leia antes de instalar' -ForegroundColor Yellow
+    Write-Host ' ----------------------------------------------------------------------' -ForegroundColor Yellow
+    Write-Host ' - Feito para fins acadêmicos (estudo, ensino e pesquisa). É gratuito e vem SEM GARANTIA:'
+    Write-Host '   você instala e usa por sua conta e risco.'
+    Write-Host ' - O modelo de IA não tem censura: pode errar, inventar e gerar conteúdo ofensivo ou ilegal.'
+    Write-Host '   O que você pede e o que faz com as respostas é responsabilidade só sua.'
+    Write-Host ' - O autor não responde por nenhum dano (perda de dados, problema no PC ou na placa, invasão,'
+    Write-Host '   uso indevido por você ou por quem você der acesso), na máxima extensão permitida pela lei.'
+    Write-Host ' - Proibido para menores de 18 anos e para qualquer uso ilegal.'
+    Write-Host ' - Pode usar, copiar, modificar e compartilhar de graça, sem vender, mantendo visível o'
+    Write-Host '   crédito "Siga @cavaleiro.ai no Instagram".'
+    Write-Host ''
+    Write-Host ' Texto completo, nesta pasta: TERMOS_DE_USO.md (Termos de Uso) e LICENSE (Licença).'
+    $invalidas = 0
+    while ($true) {
+        Write-Host ''
+        try { $r = Read-Host ' Você aceita os Termos de Uso e a Licença? S = aceito, N = cancelar, L = ler o texto completo' }
+        catch { $r = $null }
+        if ($null -eq $r) { break }                       # sem teclado (entrada redirecionada ou fechada): não aceita
+        $r = $r.Trim().ToUpperInvariant()
+        if ($r -in @('S', 'SIM', 'ACEITO')) {
+            Gravar-Aceite 'digitou S no instalador'
+            Ok "Termos de Uso e Licença (versão $TermosVersao) aceitos. Registro: local_data\termos_aceitos.txt"
+            return
+        }
+        if ($r -in @('N', 'NAO', 'NÃO')) { break }
+        if ($r -in @('L', 'LER')) { Abrir-Termos; $invalidas = 0; continue }
+        $invalidas++
+        if ($invalidas -ge 5) { break }
+        Write-Host ' Digite S e aperte Enter para aceitar, N para cancelar ou L para ler o texto completo.' -ForegroundColor Yellow
+    }
+    Write-Host ''
+    Write-Host ' Instalação cancelada: sem aceitar os Termos de Uso e a Licença não dá para instalar.' -ForegroundColor Yellow
+    Write-Host ' O instalador parou sem mudar nada no PC. Mudou de ideia? Rode o instalador de novo.'
+    Write-Host " Se não for usar o projeto, pode apagar a pasta $Raiz."
+    Write-Host ' Instalação automática (sem teclado): rode antes  $env:UNCESOREND_ACEITO_TERMOS = ''1''  ou use --aceito-termos.'
+    exit 1
+}
+
 # ================================================================================================ instalação
 Write-Host ''
 Write-Host '======================================================================' -ForegroundColor Cyan
 Write-Host ' Instalador: Dolphin Mistral 24B no seu PC (chat no navegador + servidor)' -ForegroundColor Cyan
 Write-Host " Pasta: $Raiz" -ForegroundColor Cyan
 Write-Host '======================================================================' -ForegroundColor Cyan
+
+# antes de qualquer mudança no PC: aceite dos Termos de Uso e da Licença (sai aqui se não aceitar)
+Pedir-Aceite
 
 # arquivos de um ZIP baixado pelo navegador vêm marcados como "da internet": tira a marca, para o Windows não
 # perguntar de novo a cada .bat

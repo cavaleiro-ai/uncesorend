@@ -8,6 +8,9 @@
 # Outra pasta: rode antes   $env:UNCESOREND_PASTA = 'D:\IA\uncesorend'
 # Opcoes do instalador (veja o instalar.ps1): $env:UNCESOREND_MODELO = 'Q4_K_M'   $env:UNCESOREND_SO_CHAT = '1'
 #
+# Ao baixar e instalar, voce aceita os Termos de Uso (TERMOS_DE_USO.md) e a Licenca (LICENSE) do projeto. O instalador
+# mostra um resumo e pede o aceite (S). Instalacao automatica, sem perguntas: $env:UNCESOREND_ACEITO_TERMOS = '1'
+#
 # Este arquivo so tem letras sem acento de proposito: o "irm | iex" nao aceita a marca BOM que o UTF-8 com acentos usa.
 & {
     $repo = 'cavaleiro-ai/uncesorend'
@@ -21,6 +24,7 @@
 
     Write-Host ''
     Write-Host " Baixando o projeto para $destino ..." -ForegroundColor Cyan
+    Write-Host ' Ao baixar e instalar, voce aceita os Termos de Uso e a Licenca do projeto (TERMOS_DE_USO.md e LICENSE).'
     if (Test-Path -LiteralPath $destino) {
         $itens = @(Get-ChildItem -LiteralPath $destino -Force -ErrorAction SilentlyContinue)
         $nossa = (Test-Path -LiteralPath (Join-Path $destino 'instalar.ps1')) -or (Test-Path -LiteralPath (Join-Path $destino 'start.bat'))
